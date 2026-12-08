@@ -1,0 +1,12 @@
+{
+  "flare:Kimi-K3.1-Pro:67f4b822535d": {
+    "chars_per_token": 6.330292426893276,
+    "engine": "flare",
+    "model": "Kimi-K3.1-Pro",
+    "prompt_style": "single",
+    "source_context": "8k",
+    "template_id": "67f4b822535d",
+    "updated_at": "2026-12-07T22:09:35.982564",
+    "wrapper_tokens": 193.89276478136412
+  }
+}

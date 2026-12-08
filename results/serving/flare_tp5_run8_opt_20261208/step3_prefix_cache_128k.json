@@ -1,0 +1,58 @@
+{
+  "prime": {
+    "cold": {
+      "ttft_s": 62.6405,
+      "ttft_ms": 62640.49,
+      "total_s": 62.9267,
+      "prompt_tokens": 122980,
+      "cached_tokens": 0,
+      "cold_tokens": 122980,
+      "completion_tokens": 56,
+      "finish_reason": "stop",
+      "content": "ZKV1-ANCHOR-94721",
+      "reasoning": "I need respond exact archive control code only. User supplied control code ZKV1-ANCHOR-94721 at start. Should respond just that. Ensure no extra."
+    },
+    "cold_prefill_tok_s": 1963.27,
+    "vram_hit": {
+      "ttft_s": 62.4111,
+      "ttft_ms": 62411.15,
+      "total_s": 62.7553,
+      "prompt_tokens": 122979,
+      "cached_tokens": 68,
+      "cold_tokens": 122911,
+      "completion_tokens": 51,
+      "finish_reason": "stop",
+      "content": "ZKV1-ANCHOR-94721",
+      "reasoning": "I need respond exact archive control code only. Code ZKV1-ANCHOR-94721. I'll output only code. Ensure no extra."
+    },
+    "host_stored_after_prime": 48.0,
+    "host_memory_bytes_after_prime": 25436160000.0,
+    "host_memory_records_after_prime": 49.0,
+    "vram_hits_delta": 1.0,
+    "vram_reused_tokens_delta": 68.0
+  },
+  "restore": {
+    "result": {
+      "ttft_s": 63.7665,
+      "ttft_ms": 63766.46,
+      "total_s": 64.0512,
+      "prompt_tokens": 122980,
+      "cached_tokens": 68,
+      "cold_tokens": 122912,
+      "completion_tokens": 48,
+      "finish_reason": "stop",
+      "content": "ZKV1-ANCHOR-94721",
+      "reasoning": "I need respond exact archive control code only. Top control ZKV1-ANCHOR-94721. Output that no extra."
+    },
+    "host_lookups_delta": 1.0,
+    "host_hits_delta": 1.0,
+    "host_reused_tokens_delta": 68.0,
+    "host_fetched_delta": 1.0,
+    "host_bytes_in_delta": 530903040.0,
+    "host_inbound_bps": 20000000000.0,
+    "vram_hits_delta": 0.0,
+    "vram_reused_tokens_delta": 0.0,
+    "host_memory_bytes": 52014120960.0,
+    "host_memory_records": 73.0
+  }
+}

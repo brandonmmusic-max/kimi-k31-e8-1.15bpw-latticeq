@@ -1,0 +1,244 @@
+{
+  "schema": "kimi31-qad-corpora.v1",
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "sealed_13grams_total": 879863,
+  "sealed_13grams_content_df_lt_5": 876340,
+  "sealed_13grams_boilerplate_df_ge_5": 3523,
+  "excluded_eval_rows": 479,
+  "max_13gram_overlap_limit": 0.005,
+  "cal_total_tokens": 2097152,
+  "qad_wave1_tokens": 50462720,
+  "qad_wave2_tokens": 50462720,
+  "qad_combined_tokens": 100925440,
+  "dev_canary_tokens": 786432,
+  "qad_group_pct": {
+    "anchor": 50.0,
+    "agentic": 28.0,
+    "swe": 22.0
+  },
+  "qad_domain_pct": {
+    "longctx": 5.03,
+    "agentic_int": 9.74,
+    "multilingual_cs": 2.52,
+    "swe_openhands": 11.0,
+    "legal": 2.92,
+    "swe_agent": 11.0,
+    "agentic_tool": 16.64,
+    "science": 5.03,
+    "code_cpp": 3.0,
+    "code_py": 6.01,
+    "math": 9.01,
+    "chat_if": 8.04,
+    "safety": 1.95,
+    "pretrain": 3.98,
+    "agentic_search": 1.62,
+    "multilingual_ja": 2.52
+  },
+  "audit": {
+    "cal_8k": {
+      "shape": [
+        256,
+        8192
+      ],
+      "tokens": 2097152,
+      "starts_with_xtml_open_pct": 92.19,
+      "starts_with_bos_pct": 0.0,
+      "content_13gram_overlap_max": 0.004889975550122249,
+      "content_13gram_overlap_p99": 0.004889975550122249,
+      "content_13gram_overlap_mean": 0.001841858954767726,
+      "windows_exceeding_limit": 0
+    },
+    "wave1_long_8k": {
+      "shape": [
+        4928,
+        8192
+      ],
+      "tokens": 40370176,
+      "starts_with_xtml_open_pct": 93.1,
+      "starts_with_bos_pct": 0.0,
+      "content_13gram_overlap_max": 0.004889975550122249,
+      "content_13gram_overlap_p99": 0.004889975550122249,
+      "content_13gram_overlap_mean": 0.0017789419474168863,
+      "windows_exceeding_limit": 0
+    },
+    "wave1_short_4k": {
+      "shape": [
+        2464,
+        4096
+      ],
+      "tokens": 10092544,
+      "starts_with_xtml_open_pct": 93.1,
+      "starts_with_bos_pct": 0.0,
+      "content_13gram_overlap_max": 0.004897159647404506,
+      "content_13gram_overlap_p99": 0.004897159647404506,
+      "content_13gram_overlap_mean": 0.0018782713980436802,
+      "windows_exceeding_limit": 0
+    },
+    "wave2_long_8k": {
+      "shape": [
+        4928,
+        8192
+      ],
+      "tokens": 40370176,
+      "starts_with_xtml_open_pct": 93.1,
+      "starts_with_bos_pct": 0.0,
+      "content_13gram_overlap_max": 0.004889975550122249,
+      "content_13gram_overlap_p99": 0.004889975550122249,
+      "content_13gram_overlap_mean": 0.0017583520544247927,
+      "windows_exceeding_limit": 0
+    },
+    "wave2_short_4k": {
+      "shape": [
+        2464,
+        4096
+      ],
+      "tokens": 10092544,
+      "starts_with_xtml_open_pct": 93.1,
+      "starts_with_bos_pct": 0.0,
+      "content_13gram_overlap_max": 0.004897159647404506,
+      "content_13gram_overlap_p99": 0.004897159647404506,
+      "content_13gram_overlap_mean": 0.0018577009425442335,
+      "windows_exceeding_limit": 0
+    },
+    "dev_long_8k": {
+      "shape": [
+        64,
+        8192
+      ],
+      "tokens": 524288,
+      "starts_with_xtml_open_pct": 93.75,
+      "starts_with_bos_pct": 0.0,
+      "content_13gram_overlap_max": 0.004889975550122249,
+      "content_13gram_overlap_p99": 0.004812958435207824,
+      "content_13gram_overlap_mean": 0.0017630654034229828,
+      "windows_exceeding_limit": 0
+    },
+    "dev_short_4k": {
+      "shape": [
+        64,
+        4096
+      ],
+      "tokens": 262144,
+      "starts_with_xtml_open_pct": 93.75,
+      "starts_with_bos_pct": 0.0,
+      "content_13gram_overlap_max": 0.004897159647404506,
+      "content_13gram_overlap_p99": 0.004897159647404506,
+      "content_13gram_overlap_mean": 0.002081292850146915,
+      "windows_exceeding_limit": 0
+    }
+  },
+  "per_domain_collection": {
+    "agentic_tool": {
+      "group": "agentic",
+      "docs": 16934,
+      "tokens": 66747883,
+      "rej": 4133,
+      "max_ov": 0.004897159647404506
+    },
+    "agentic_int": {
+      "group": "agentic",
+      "docs": 3377,
+      "tokens": 15111555,
+      "rej": 37,
+      "max_ov": 0.004897159647404506
+    },
+    "agentic_search": {
+      "group": "agentic",
+      "docs": 2785,
+      "tokens": 22745994,
+      "rej": 2425,
+      "max_ov": 0.004897159647404506
+    },
+    "swe_agent": {
+      "group": "swe",
+      "docs": 8453,
+      "tokens": 62905135,
+      "rej": 4817,
+      "max_ov": 0.004897159647404506
+    },
+    "swe_openhands": {
+      "group": "swe",
+      "docs": 2081,
+      "tokens": 17047552,
+      "rej": 1,
+      "max_ov": 0.00293398533007335
+    },
+    "math": {
+      "group": "anchor",
+      "docs": 2158,
+      "tokens": 14072306,
+      "rej": 13,
+      "max_ov": 0.004897159647404506
+    },
+    "code_py": {
+      "group": "anchor",
+      "docs": 1886,
+      "tokens": 9569726,
+      "rej": 57,
+      "max_ov": 0.004889975550122249
+    },
+    "code_cpp": {
+      "group": "anchor",
+      "docs": 668,
+      "tokens": 5062267,
+      "rej": 20,
+      "max_ov": 0.004889975550122249
+    },
+    "chat_if": {
+      "group": "anchor",
+      "docs": 2545,
+      "tokens": 12625111,
+      "rej": 2,
+      "max_ov": 0.004897159647404506
+    },
+    "science": {
+      "group": "anchor",
+      "docs": 5690,
+      "tokens": 23037060,
+      "rej": 1715,
+      "max_ov": 0.004897159647404506
+    },
+    "longctx": {
+      "group": "anchor",
+      "docs": 1092,
+      "tokens": 8077197,
+      "rej": 0,
+      "max_ov": 0.0031831537708129284
+    },
+    "multilingual_ja": {
+      "group": "anchor",
+      "docs": 629,
+      "tokens": 4326629,
+      "rej": 12,
+      "max_ov": 0.004407443682664055
+    },
+    "multilingual_cs": {
+      "group": "anchor",
+      "docs": 1362,
+      "tokens": 4330829,
+      "rej": 0,
+      "max_ov": 0.0004897159647404506
+    },
+    "pretrain": {
+      "group": "anchor",
+      "docs": 6482,
+      "tokens": 6511181,
+      "rej": 0,
+      "max_ov": 0.0004889975550122249
+    },
+    "legal": {
+      "group": "anchor",
+      "docs": 9506,
+      "tokens": 4919387,
+      "rej": 0,
+      "max_ov": 0.0026934378060724778
+    },
+    "safety": {
+      "group": "anchor",
+      "docs": 20474,
+      "tokens": 15190362,
+      "rej": 1648,
+      "max_ov": 0.004897159647404506
+    }
+  }
+}

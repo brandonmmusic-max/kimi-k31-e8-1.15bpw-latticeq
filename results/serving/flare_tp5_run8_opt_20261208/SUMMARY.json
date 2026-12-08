@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "checkpoint": "brandonmusic/Kimi-K3.1-Pro-E8-1.15bpw@cd5688ac8b705fe1c40e4ec1c431de748fc72b3d",
+  "runtime": {
+    "engine": "Flare v0.7.1 (a2606642)",
+    "topology": "TP=5 / DCP=5",
+    "hardware": "5x NVIDIA RTX PRO 6000 Blackwell (SM120)",
+    "fixed_gpu_vram_gib": 433.3,
+    "host_offload_gib": 0.0,
+    "active_vram_kv_gib": 21.1,
+    "active_vram_kv_tokens": 1073920,
+    "host_ram_prefix_cache_gib": 112.0,
+    "host_ram_prefix_cache_slots": 10637,
+    "host_ram_prefix_cache_compression": "ZKV1 (CPU lossless)",
+    "max_model_len": 1048320,
+    "speculative_decoding": "DFlash2 W=8",
+    "autotune_effort": "off",
+    "sampling": "default_unpinned",
+    "server_failed_requests": 0,
+    "cumulative_prefill_tokens": 3038780,
+    "cumulative_generated_tokens": 374943
+  },
+  "receipt_notes": {
+    "step2_tetris_max_html.json": "Single-file HTML Tetris (5x, max_tokens=8192, reasoning_effort=max, default sampling)",
+    "step2_tetris_low.json": "Single-file HTML Tetris (5x, max_tokens=8192, reasoning_effort=low, default sampling)",
+    "step2_tetris_max.json": "Bonus Sieve of Eratosthenes coding-peak receipt (5x, max_tokens=8192, default sampling)"
+  },
+  "capability_suite_run8": {
+    "total_passed": 20,
+    "total_runs": 20,
+    "pass_rate": 1.0,
+    "cumulative_with_baseline_passed": 55,
+    "cumulative_with_baseline_runs": 55,
+    "lavd_test": {
+      "exact": 5,
+      "total": 5,
+      "fail": 0,
+      "hit_max_tokens": 0,
+      "agg_gen_tok_s": 73.28
+    },
+    "estonia": {
+      "pass": 5,
+      "total": 5,
+      "decoy": 0,
+      "fail": 0,
+      "agg_gen_tok_s": 64.19
+    },
+    "hotel_lights": {
+      "exact": 5,
+      "total": 5,
+      "fail": 0,
+      "hit_max_tokens": 0,
+      "agg_gen_tok_s": 60.6
+    },
+    "needle_256k": {
+      "passed": 5,
+      "total": 5,
+      "prompt_tokens": 262138,
+      "cold_prompt_tokens": 262071,
+      "depths_percent": [
+        5,
+        25,
+        50,
+        75,
+        95
+      ],
+      "mean_cold_prefill_tok_s": 1902.48,
+      "mean_decode_tok_s": 146.32
+    }
+  },
+  "tier2_host_ram_zkv1_restore": {
+    "prompt_tokens": 123031,
+    "cached_tokens_total": 122970,
+    "vram_reused_tokens": 68,
+    "host_ram_reused_tokens": 122902,
+    "host_ram_restored_bytes": 2701455360,
+    "host_ram_restored_gib": 2.52,
+    "host_inbound_gb_s": 13.12,
+    "end_to_end_ttft_ms": 691.87,
+    "vram_hit_ttft_ms": 561.67,
+    "net_host_restore_overhead_ms": 130.2,
+    "exact_code_match": true
+  },
+  "before_vs_after_throughput": {
+    "cold_prefill_c1_tok_s": {
+      "8k": {
+        "baseline": 912.0,
+        "optimized": 1960.0,
+        "gain_pct": 114.9
+      },
+      "64k": {
+        "baseline": 933.0,
+        "optimized": 2004.0,
+        "gain_pct": 114.8
+      },
+      "128k": {
+        "baseline": 927.0,
+        "optimized": 1972.0,
+        "gain_pct": 112.7
+      },
+      "256k": {
+        "baseline": 904.32,
+        "optimized": 1902.48,
+        "gain_pct": 110.4
+      }
+    },
+    "sustained_decode_ctx0_agg_tok_s": {
+      "C1": {
+        "baseline": 91.95,
+        "optimized": 93.66,
+        "gain_pct": 1.9
+      },
+      "C2": {
+        "baseline": 132.37,
+        "optimized": 150.11,
+        "gain_pct": 13.4
+      },
+      "C4": {
+        "baseline": 185.42,
+        "optimized": 210.86,
+        "gain_pct": 13.7
+      },
+      "C8": {
+        "baseline": 246.6,
+        "optimized": 284.37,
+        "gain_pct": 15.3
+      }
+    },
+    "tetris_html_max_tokens_8192": {
+      "reasoning_effort_max_median_tok_s": {
+        "baseline": 97.57,
+        "optimized": 108.89,
+        "gain_pct": 11.6
+      },
+      "reasoning_effort_max_best_tok_s": {
+        "baseline": 98.92,
+        "optimized": 109.96,
+        "gain_pct": 11.2
+      },
+      "reasoning_effort_low_median_tok_s": {
+        "baseline": 122.26,
+        "optimized": 137.27,
+        "gain_pct": 12.3
+      },
+      "reasoning_effort_low_best_tok_s": {
+        "baseline": 130.07,
+        "optimized": 158.26,
+        "gain_pct": 21.7
+      }
+    },
+    "sieve_coding_peak_bonus": {
+      "median_tok_s": 181.84,
+      "best_tok_s": 200.66,
+      "cjk_runs": 0
+    },
+    "decode_at_256k_tok_s": {
+      "baseline": 130.49,
+      "optimized": 146.32,
+      "gain_pct": 12.1
+    }
+  }
+}

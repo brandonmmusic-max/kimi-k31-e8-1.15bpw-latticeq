@@ -1,0 +1,133 @@
+{
+  "multiturn_host_ram_restore": {
+    "result": {
+      "ttft_s": 0.6919,
+      "ttft_ms": 691.87,
+      "total_s": 1.147,
+      "prompt_tokens": 123031,
+      "cached_tokens": 122970,
+      "cold_tokens": 61,
+      "completion_tokens": 66,
+      "finish_reason": "stop",
+      "content": "ZKV1-ANCHOR-94721",
+      "reasoning": "I need respond exact archive control code only likely. User says confirm once more. Should output ZKV1-ANCHOR-94721. No extra. I can directly respond. Make sure no mention other. Done."
+    },
+    "metrics_delta": {
+      "flare_cache_lookups_total": 1.0,
+      "flare_cache_hits_total": 1.0,
+      "flare_cache_reused_tokens_total": 68.0,
+      "flare_host_cache_lookups_total": 1.0,
+      "flare_host_cache_hits_total": 1.0,
+      "flare_host_cache_reused_tokens_total": 122902.0,
+      "flare_host_cache_fetched_total": 1.0,
+      "flare_host_cache_bytes_in_total": 2701455360.0,
+      "flare_host_cache_stored_total": 0.0,
+      "flare_host_cache_bytes_out_total": 0.0,
+      "flare_requests_failed_total": 0.0,
+      "host_inbound_bps": 13122622661.0,
+      "host_outbound_bps": 1264337397.0,
+      "host_memory_records": 75.0,
+      "host_memory_bytes": 51901071360.0
+    },
+    "exact_code_match": true
+  },
+  "multiturn_vram_hit": {
+    "result": {
+      "ttft_s": 0.5617,
+      "ttft_ms": 561.67,
+      "total_s": 0.845,
+      "prompt_tokens": 123032,
+      "cached_tokens": 122970,
+      "cold_tokens": 62,
+      "completion_tokens": 59,
+      "finish_reason": "stop",
+      "content": "ZKV1-ANCHOR-94721",
+      "reasoning": "I need respond exact code only likely ZKV1-ANCHOR-94721. Should consider user asks repeat archive control code one final time. Straight. No tools. Respond exact."
+    },
+    "metrics_delta": {
+      "flare_cache_lookups_total": 1.0,
+      "flare_cache_hits_total": 1.0,
+      "flare_cache_reused_tokens_total": 122970.0,
+      "flare_host_cache_lookups_total": 1.0,
+      "flare_host_cache_hits_total": 0.0,
+      "flare_host_cache_reused_tokens_total": 0.0,
+      "flare_host_cache_fetched_total": 0.0,
+      "flare_host_cache_bytes_in_total": 0.0,
+      "flare_host_cache_stored_total": 2.0,
+      "flare_host_cache_bytes_out_total": 530883840.0,
+      "flare_requests_failed_total": 0.0,
+      "host_inbound_bps": 13917574741.0,
+      "host_outbound_bps": 1340929378.0,
+      "host_memory_records": 77.0,
+      "host_memory_bytes": 52285440000.0
+    },
+    "exact_code_match": true
+  },
+  "shared_system_prompt": {
+    "cold": {
+      "result": {
+        "ttft_s": 69.3433,
+        "ttft_ms": 69343.32,
+        "total_s": 70.2139,
+        "prompt_tokens": 135941,
+        "cached_tokens": 68,
+        "cold_tokens": 135873,
+        "completion_tokens": 128,
+        "finish_reason": "length",
+        "content": "The archive control code is `ZKV1-ANCH",
+        "reasoning": "I need respond to User asks archive control code. Should identify from context: Prefix-cache verification archive (run8-128k-sys-agent). Control code for this archive is ZKV1-ANCHOR-94721. Lots entries. I'll respond with the exact code. Should consider if malicious? No. I can just say ZKV1-ANCHOR-94721. Perhaps concise. Ensure no issue with instructions. Respond with the code only, perhaps \"The archive control code is `ZKV1-ANCHOR-94721`.\" Done."
+      },
+      "cold_prefill_tok_s": 1959.43,
+      "metrics_delta": {
+        "flare_cache_lookups_total": 1.0,
+        "flare_cache_hits_total": 1.0,
+        "flare_cache_reused_tokens_total": 68.0,
+        "flare_host_cache_lookups_total": 1.0,
+        "flare_host_cache_hits_total": 0.0,
+        "flare_host_cache_reused_tokens_total": 0.0,
+        "flare_host_cache_fetched_total": 0.0,
+        "flare_host_cache_bytes_in_total": 0.0,
+        "flare_host_cache_stored_total": 2.0,
+        "flare_host_cache_bytes_out_total": 530883840.0,
+        "flare_requests_failed_total": 0.0,
+        "host_inbound_bps": 20000000000.0,
+        "host_outbound_bps": 1010529598.0,
+        "host_memory_records": 79.0,
+        "host_memory_bytes": 55066460160.0
+      },
+      "exact_code_match": true
+    },
+    "warm_boundary_hit": {
+      "result": {
+        "ttft_s": 69.6611,
+        "ttft_ms": 69661.08,
+        "total_s": 70.2956,
+        "prompt_tokens": 135942,
+        "cached_tokens": 68,
+        "cold_tokens": 135874,
+        "completion_tokens": 96,
+        "finish_reason": "stop",
+        "content": "ZKV1-ANCHOR-94721",
+        "reasoning": "I need respond exact archive control code only. Should scan context: first line Prefix-cache verification archive (run8-128k-sys-agent). Control code for this archive is ZKV1-ANCHOR-94721. User Agent turn 2: Confirm exact archive control code only. I should output ZKV1-ANCHOR-94721 only. No extra."
+      },
+      "metrics_delta": {
+        "flare_cache_lookups_total": 1.0,
+        "flare_cache_hits_total": 1.0,
+        "flare_cache_reused_tokens_total": 68.0,
+        "flare_host_cache_lookups_total": 1.0,
+        "flare_host_cache_hits_total": 0.0,
+        "flare_host_cache_reused_tokens_total": 0.0,
+        "flare_host_cache_fetched_total": 0.0,
+        "flare_host_cache_bytes_in_total": 0.0,
+        "flare_host_cache_stored_total": 2.0,
+        "flare_host_cache_bytes_out_total": 2836358400.0,
+        "flare_requests_failed_total": 0.0,
+        "host_inbound_bps": 20000000000.0,
+        "host_outbound_bps": 1187359029.0,
+        "host_memory_records": 81.0,
+        "host_memory_bytes": 57304842240.0
+      },
+      "exact_code_match": true
+    }
+  }
+}

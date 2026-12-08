@@ -1,0 +1,10 @@
+# Dedicated Flare v0.7.0 (bfb4bde5) export & serving configuration for Kimi-K3.1-Pro E8 1.15bpw TP5.
+[paths]
+cuda = "/usr/local/cuda-13.2"
+hub_cache = "/home/brandonmusic/.cache/huggingface/hub"
+kernel_cache = "/media/brandonmusic/lawdawg/kimi31-tp5-e8-dev/cache/kernels"
+core_cache = "/media/brandonmusic/lawdawg/kimi31-e8-1.15bpw-flare"
+export_staging = "/media/brandonmusic/lawdawg/kimi31-tp5-e8-dev/cache/staging"
+
+[preparation]
+compile_workers = 32

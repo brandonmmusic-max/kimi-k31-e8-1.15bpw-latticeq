@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "checkpoint": "brandonmusic/Kimi-K3.1-Pro-E8-1.15bpw@cd5688ac8b705fe1c40e4ec1c431de748fc72b3d",
+  "runtime": {
+    "engine": "Flare v0.7.0 (bfb4bde5)",
+    "topology": "TP=5 / DCP=5",
+    "hardware": "5x NVIDIA RTX PRO 6000 Blackwell (SM120)",
+    "fixed_gpu_vram_gib": 434.9,
+    "host_offload_gib": 0.0,
+    "kv_cache_gib": 25.8,
+    "kv_cache_tokens": 1365120,
+    "max_model_len": 1048320,
+    "speculative_decoding": "DFlash2 W=8",
+    "autotune_effort": "off",
+    "sampling": "default_unpinned",
+    "server_failed_requests": 0,
+    "cumulative_prefill_tokens": 2506482,
+    "cumulative_generated_tokens": 416730
+  },
+  "capability_suite": {
+    "total_passed": 35,
+    "total_runs": 35,
+    "pass_rate": 1.0,
+    "lavd_test": {
+      "exact": 10,
+      "total": 10,
+      "fail": 0,
+      "hit_max_tokens": 0,
+      "runs": "2x5 C=5"
+    },
+    "estonia": {
+      "pass": 10,
+      "total": 10,
+      "decoy": 0,
+      "fail": 0,
+      "runs": "2x5 C=5"
+    },
+    "hotel_lights": {
+      "exact": 10,
+      "total": 10,
+      "fail": 0,
+      "hit_max_tokens": 0,
+      "runs": "2x5 C=5"
+    },
+    "needle_256k": {
+      "passed": 5,
+      "total": 5,
+      "prompt_tokens": 262138,
+      "cold_prompt_tokens": 262071,
+      "depths_percent": [
+        5,
+        25,
+        50,
+        75,
+        95
+      ],
+      "mean_cold_prefill_tok_s": 904.32,
+      "mean_decode_tok_s": 130.49
+    }
+  },
+  "throughput_baseline_autotune_off": {
+    "sustained_decode_ctx0_agg_tok_s": {
+      "C1": 91.95,
+      "C2": 132.37,
+      "C4": 185.42,
+      "C8": 246.6
+    },
+    "cold_prefill_c1_tok_s": {
+      "8k": 912.0,
+      "64k": 933.0,
+      "128k": 927.0,
+      "256k": 904.32
+    },
+    "tetris_html_max_tokens_8192": {
+      "reasoning_effort_max": {
+        "runs": 5,
+        "median_tok_s": 97.57,
+        "best_tok_s": 98.92,
+        "cjk_runs": 0
+      },
+      "reasoning_effort_low": {
+        "runs": 5,
+        "median_tok_s": 122.26,
+        "best_tok_s": 130.07,
+        "dflash2_tok_per_round": 3.294,
+        "dflash2_accept_pct": 57.1,
+        "clean_html_close_runs": [
+          4,
+          5
+        ]
+      }
+    }
+  }
+}

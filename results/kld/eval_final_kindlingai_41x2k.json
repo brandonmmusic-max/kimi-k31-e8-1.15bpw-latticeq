@@ -1,0 +1,104 @@
+{
+  "encoded_dir": "/mnt/nvme/kimi31_sub2bit/encoded_swapped",
+  "delta_ckpt": "/mnt/nvme/kimi31_sub2bit/encoded_swapped/swapped_delta",
+  "kindlingai_pt": "/mnt/nvme/kimi31/corpus/kindlingai_heldout_41x2k.pt",
+  "teacher_logits_dir": "/mnt/nvme/scratch/kindlingai_teacher_logits_sglang",
+  "teacher_selfcheck_eval2k_000": {
+    "status": "PASS",
+    "reference": "/mnt/nvme/scratch/sealed_teacher_logits/cuts-2048/eval2k-000.safetensors",
+    "fp64_mean_kl": 0.0,
+    "fp64_max_kl": 0.0,
+    "fp64_top1_agree_pct": 100.0,
+    "top1_next_acc": 0.413776,
+    "capture_s": 2.23
+  },
+  "opt_b_plus_plus": {
+    "tag": "OptB++",
+    "n_rows": 41,
+    "n_positions": 83927,
+    "mean_kld": 0.373855,
+    "ci95": [
+      0.302373,
+      0.449764
+    ],
+    "median": 0.07175,
+    "p90": 0.952924,
+    "p99": 4.588606,
+    "p99_9": 8.140124,
+    "top1_pct": 79.7,
+    "mean_H": 1.129536,
+    "nkl": 0.330981,
+    "per_domain": {
+      "code": 0.337228,
+      "de": 0.355386,
+      "es": 0.232027,
+      "fr": 0.266687,
+      "it": 0.317971,
+      "ja": 0.324753,
+      "prose": 0.479912,
+      "pt": 0.285177,
+      "reasoning": 0.076513,
+      "structured": 0.494356,
+      "zh": 0.6712
+    },
+    "per_source": {
+      "code.jsonl": 0.337228,
+      "de.jsonl": 0.355386,
+      "es.jsonl": 0.232027,
+      "fr.jsonl": 0.266687,
+      "it.jsonl": 0.317971,
+      "ja.jsonl": 0.324753,
+      "prose.jsonl": 0.479912,
+      "pt.jsonl": 0.285177,
+      "reasoning.jsonl": 0.076513,
+      "structured.jsonl": 0.494356,
+      "zh.jsonl": 0.6712
+    },
+    "eval_sec": 251.1
+  },
+  "bf16_dense": {
+    "tag": "BF16",
+    "n_rows": 41,
+    "n_positions": 83927,
+    "mean_kld": 0.367171,
+    "ci95": [
+      0.29595,
+      0.443063
+    ],
+    "median": 0.067832,
+    "p90": 0.93267,
+    "p99": 4.583039,
+    "p99_9": 8.110813,
+    "top1_pct": 80.1,
+    "mean_H": 1.129536,
+    "nkl": 0.325063,
+    "per_domain": {
+      "code": 0.329754,
+      "de": 0.346351,
+      "es": 0.226222,
+      "fr": 0.259735,
+      "it": 0.311076,
+      "ja": 0.31647,
+      "prose": 0.471942,
+      "pt": 0.277303,
+      "reasoning": 0.07211,
+      "structured": 0.496593,
+      "zh": 0.661066
+    },
+    "per_source": {
+      "code.jsonl": 0.329754,
+      "de.jsonl": 0.346351,
+      "es.jsonl": 0.226222,
+      "fr.jsonl": 0.259735,
+      "it.jsonl": 0.311076,
+      "ja.jsonl": 0.31647,
+      "prose.jsonl": 0.471942,
+      "pt.jsonl": 0.277303,
+      "reasoning.jsonl": 0.07211,
+      "structured.jsonl": 0.496593,
+      "zh.jsonl": 0.661066
+    },
+    "eval_sec": 100.6
+  },
+  "delta_optb_minus_bf16": 0.006684
+}
