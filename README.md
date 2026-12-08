@@ -21,7 +21,7 @@ Complete quantization encoder, QAD distillation engine, corpus and SGLang teache
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Sealed `windows-8192` (`128 x 8K`, `mixed_nvfp4_mxfp8`) | `1,048,448` | **`0.394126`** | `0.438628` | `81.32%` | **`0.049463`** / **`0.051358`** | **`92.55%`** | `1.074113` (`93.01%`) |
 | Sealed `cuts-2048` (`512 x 2K`, `mixed_nvfp4_mxfp8`) | `1,048,064` | **`0.288510`** | `0.306446` | `82.98%` | **`0.073911`** / `0.072486` | **`90.54%`** | `0.415274` (`92.31%`) |
-| Public KindlingAI `41 x 2K` (`mixed_nvfp4_mxfp8` / `bf16`) | `83,927` | — | **`0.373855`** / `0.367171` | `79.70%` / `80.10%` | **`0.076513`** / `0.072110` (`reasoning.jsonl`) | — | Raw mixed prose/multilingual (`zh = 0.671`, `prose = 0.480`) |
+| Public KindlingAI `41 x 2K` (`mixed_nvfp4_mxfp8` / `bf16`) | `83,927` | — | **`0.373855`** / `0.367171` | `79.70%` / `80.10%` | **`0.076513`** / `0.072110` (`reasoning.jsonl`, sole pure `xtml_chat` slice) | — | `31/41` rows are unformatted `raw_text` (`zh = 0.671`, `prose = 0.480`, `n_asst = 0`); in XTML assistant mode, `chat_if = 0.0574` and `multilingual = 0.0635` |
 
 ### Pure-VRAM Serving Verification (`5 x RTX PRO 6000 Blackwell`, Flare `v0.7.1`, `TP=5 / DCP=5`, `results/serving/`)
 

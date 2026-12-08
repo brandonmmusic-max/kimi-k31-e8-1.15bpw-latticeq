@@ -25,10 +25,24 @@ Source receipts: `results/kld/eval_final_128x8k_512x2k.json`, `results/kld/eval_
 
 ### C. External Held-Out Public Panel (`kindlingai/exlr8`, `41 x 2,048` = `83,927` Positions)
 
-| Dense Serving Precision | Overall Mean KLD (`95% CI`) | Median / p99 | Top-1 | `reasoning.jsonl` | `code.jsonl` | `prose.jsonl` | `structured.jsonl` | `zh.jsonl` |
+Crucial provenance note (`manifests/kindlingai_heldout_41x2k_provenance.json`): `31` of the `41` rows (`prose.jsonl`, `zh.jsonl`, `code.jsonl`, `de/es/fr/it/ja/pt.jsonl`) are tokenized as unformatted `raw_text` (zero XTML chat/assistant markers), `structured.jsonl` (`3` rows) mixes `11` `raw_text` documents with `4` `xtml_chat` documents, and only `reasoning.jsonl` (`7` rows) is pure `xtml_chat`.
+
+| Dense Serving Precision | Overall Mean KLD (`95% CI`) | Median / p99 | Top-1 | `reasoning.jsonl` (`xtml_chat`) | `code.jsonl` (`raw_text`) | `prose.jsonl` (`raw_text`) | `structured.jsonl` (mixed) | `zh.jsonl` (`raw_text`) |
 |---|---:|---|---:|---:|---:|---:|---:|---:|
 | `mixed_nvfp4_mxfp8` (declared) | **`0.373855`** `[0.3024, 0.4498]` | `0.0717 / 4.5886` | `79.70%` | **`0.076513`** | `0.337228` | `0.479912` | `0.494356` | `0.671200` |
 | `bf16` (stored dense shards) | **`0.367171`** `[0.2959, 0.4431]` | `0.0678 / 4.5830` | `80.10%` | **`0.072110`** | `0.329754` | `0.471942` | `0.496593` | `0.661066` |
+
+### D. XTML Assistant KLD vs `raw_text` Continuation Across Matching Domains (`windows-8192`)
+
+Comparing the same domains in `raw_text` / prompt spans against XTML assistant spans reveals that the elevated `0.34..0.67` KLD values on `KindlingAI` and `pretrain` belong specifically to unformatted `raw_text` continuation (zero XTML assistant turns), NOT to assistant-mode prose or multilingual generation:
+
+| Domain | `raw_text` / Prompt KLD | XTML Assistant KLD (`8K` / `2K`) | `8K` Assistant Tokens / Mean `H` | `8K` Assistant Top-1 |
+|---|---:|---:|---:|---:|
+| Open chat / general prose (`chat_if` vs KindlingAI `prose.jsonl`) | `0.6135` prompt (`0.4799` KindlingAI `raw_text`) | **`0.0574`** / `0.0701` | `137,442` / `H = 1.03` | **`90.8%`** |
+| Multilingual (`multilingual` vs KindlingAI `zh/de/ja` `raw_text`) | `0.9731` prompt (`0.325..0.671` KindlingAI `raw_text`) | **`0.0635`** / `0.0897` | `74,780` / `H = 1.08` | **`90.4%`** |
+| Code (`code` vs KindlingAI `code.jsonl`) | `0.9391` prompt (`0.3372` KindlingAI `raw_text`) | **`0.0337`** / `0.0557` | `87,242` / `H = 0.82` | **`92.5%`** |
+| Safety / open-ended chat (`safety`) | `0.6058` prompt | **`0.0918`** / `0.1032` | `33,759` / `H = 0.96` | **`87.6%`** |
+| Pretraining web / raw legal text (`pretrain` / `legal`) | `0.4965` / `0.1600` (`n_asst = 0`, 100% `raw_text`) | Not measured (`n_asst = 0`) | `0` | — |
 
 ---
 
@@ -86,6 +100,8 @@ Note an independent validation from `kindlingai/glm-5.3-exlr8-k2-k3-k4`: Kindlin
 - **Where it is NOT winning**: Pure raw all-token KLD on mixed prose/multilingual/code text (`0.3739` on KindlingAI `41x2K` vs `0.1017` for `kindlingai k1p5` at `1.50 bpw`, `564 GiB`). Pushing `80.4%` of experts down to `1.00 bpw` incurs a real rate-distortion penalty on cold factual, multilingual (`zh = 0.671`), and raw prose (`0.480`) tokens that Stage 1 QAD (with frozen `E_8` codes) does not erase.
 
 ### Is it fair to say this behaves like a `3 bpw EXL3` quant generally speaking?
-**No as a blanket general claim; Yes strictly scoped to English reasoning, coding, and structured agentic assistant generation.**
-- **Where the `3 bpw EXL3` comparison IS fair and quantitatively backed**: On assistant-generated reasoning, math, coding, instruction-following, and tool-calling trajectories, `0.0495` (8K assistant) / `0.0739` (2K assistant) / `0.0765` (KindlingAI `reasoning.jsonl`) with `92.55%` Top-1 sits directly in the same `0.05..0.07` model-written KLD band as `GLM-5.3 EXLR8 bit300..bit340` (`0.071..0.050`), `GLM-5.3-Flash EXL3 K3` (`0.0505`), and `DeepSeek-V4.1-Flash 3.00 bpw` (`0.0528` 2K).
-- **Where the `3 bpw EXL3` comparison is NOT fair**: On multilingual prose (`zh = 0.671`, `de = 0.355`, `ja = 0.325`), creative/general prose (`0.480`), raw pretraining text (`0.496`), raw JSON/code continuation (`0.337..0.494`), and rare parametric facts stored in cold `1.00 bpw` experts, a `3 bpw EXL3` quant retains `~3x..6x` lower divergence and much higher verbatim world-knowledge fidelity. Describing this checkpoint accurately means pairing the **exact assistant KLD (`0.0495`) and capability suite (`55/55`)** alongside the **exact all-token Equal-11 (`0.3941`) and KindlingAI `41x2K` (`0.3739`) receipts**.
+**Yes across XTML assistant generation in all 9 chat/agentic/multilingual domains; No on unformatted `raw_text` completion and base-distribution closeness.**
+- **Where the `3 bpw EXL3` comparison IS fair and quantitatively backed**: Across every domain actually measured inside XTML assistant turns (`650,244` 8K tokens and `334,128` 2K tokens), the checkpoint lands in the `0.034..0.092` nats (`8K`) / `0.056..0.112` nats (`2K`) band — including high-entropy open chat prose (`chat_if`: `0.0574` at `H = 1.03`, `90.8%` Top-1), multilingual assistant output (`multilingual`: `0.0635` at `H = 1.08`, `90.4%` Top-1), coding (`0.0337`, `92.5%` Top-1), math (`0.0353`, `94.8%` Top-1), agentic tool use (`0.0575`, `92.9%` Top-1), and unseen KindlingAI `reasoning.jsonl` (`0.0765`, the sole pure `xtml_chat` slice in KindlingAI `41x2K`). Overall `8K` assistant KLD (`0.0495` weighted / `0.0514` Equal-9, `92.55%` Top-1) sits directly inside the `0.05..0.07` model-written KLD band of `GLM-5.3 EXLR8 bit300..bit340` (`0.071..0.050`), `GLM-5.3-Flash EXL3 K3` (`0.0505`), and `DeepSeek-V4.1-Flash 3.00 bpw` (`0.0528` 2K).
+- **Where the `3 bpw EXL3` comparison is NOT fair (and what remains unmeasured)**:
+  1. On unformatted `raw_text` document continuation (`KindlingAI` `prose.jsonl = 0.480`, `zh.jsonl = 0.671`, `code.jsonl = 0.337`, sealed `pretrain = 0.4965`, `legal = 0.1600`, all with `n_asst = 0`) and masked prompt/tool positions (`1.0741`), `1.148 bpw` trails `1.5..3.0 bpw` trellis quantizations by `3x..6x` (`0.3739` vs `0.1017` for `kindlingai k1p5` on the mostly-`raw_text` KindlingAI panel).
+  2. Long-form creative fiction and rare parametric world-knowledge recall in assistant mode were NOT isolated in a dedicated assistant-span eval (all long `prose.jsonl` and `pretrain` documents had `n_asst = 0`), and `80.42%` of routed experts sit at `1.00 bpw` where cold factual recall is fundamentally tighter than at `3.0 bpw`. Describing this checkpoint accurately means pairing the **exact assistant KLD across all 9 domains (`0.0495` weighted, `0.0574` `chat_if`, `0.0635` `multilingual`) and `55/55` capability suite** alongside the **exact all-token Equal-11 (`0.3941`) and `raw_text`-heavy KindlingAI `41x2K` (`0.3739`) receipts**.
