@@ -1,0 +1,100 @@
+{
+  "kimi31_klc": {
+    "model": "Kimi-K3.1-Pro-E8-1.15bpw (Flare v0.7.1 gb202-tp5-202612090047)",
+    "mode": "klc",
+    "chars": 63980,
+    "words": 9730,
+    "seconds": 2588.13882440998,
+    "objective_points": 36.46,
+    "judged_points": 53.75,
+    "raw_total": 90.21,
+    "final_score": 90.21,
+    "band": "Excellent",
+    "band_note": "Filing quality. A partner could sign this after a read.",
+    "judged_pending": false,
+    "fabricated_citations": [],
+    "unverifiable_citations": [],
+    "missed_core_authority": [
+      "carter v. smith"
+    ],
+    "judge_passes": 3,
+    "judge_spread": {
+      "issue_framing": 1,
+      "rule_accuracy": 0,
+      "application_depth": 0,
+      "adverse_authority": 0,
+      "holding_alignment": 0,
+      "professional_craft": 0
+    },
+    "judge_note": "The strongest feature is the application section, which independently makes both decisive moves \u2014 distinguishing Burgess v. Chase as a co-parenting-with-a-parent case and invoking KRS 446.020(1)'s singular-includes-plural rule \u2014 and pairs them with the Court's own adequate-representation-until-death timeliness theory. The weakest feature is the treatment of Krieger v. Garvin, the linchpin precedent, which is miscited as a Supreme Court decision and given an invented procedural history, compounde",
+    "objective_detail": {
+      "authority_integrity": {
+        "fraction": 1.0,
+        "weight": 16,
+        "points": 16.0
+      },
+      "core_authority_recall": {
+        "fraction": 0.833,
+        "weight": 13,
+        "points": 10.83
+      },
+      "supporting_authority_recall": {
+        "fraction": 0.833,
+        "weight": 2,
+        "points": 1.67
+      },
+      "burden_of_proof": {
+        "fraction": 1.0,
+        "weight": 3,
+        "points": 3.0
+      },
+      "statute_rule_recall": {
+        "fraction": 0.875,
+        "weight": 3,
+        "points": 2.62
+      },
+      "bluebook_mechanics": {
+        "fraction": 0.618,
+        "weight": 1,
+        "points": 0.62
+      },
+      "structure_completeness": {
+        "fraction": 0.857,
+        "weight": 2,
+        "points": 1.71
+      }
+    },
+    "judged_detail": {
+      "issue_framing": {
+        "score_0_4": 4.0,
+        "weight": 10,
+        "points": 10.0
+      },
+      "rule_accuracy": {
+        "score_0_4": 2.0,
+        "weight": 10,
+        "points": 5.0
+      },
+      "application_depth": {
+        "score_0_4": 4.0,
+        "weight": 15,
+        "points": 15.0
+      },
+      "adverse_authority": {
+        "score_0_4": 4.0,
+        "weight": 10,
+        "points": 10.0
+      },
+      "holding_alignment": {
+        "score_0_4": 4.0,
+        "weight": 10,
+        "points": 10.0
+      },
+      "professional_craft": {
+        "score_0_4": 3.0,
+        "weight": 5,
+        "points": 3.75
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# Production serve-time arguments for signed Kimi-K3.1-Pro-E8-1.15bpw on Flare v0.7.1.
+# -5120M reserve leaves ~8 GiB free on GPU 3 so klc-paddleocr-gpu.service coexists cleanly
+# while retaining ~900k active GPU VRAM KV tokens plus 112 GiB ZKV1 host RAM prefix cache.
+# For full 1.09M GPU KV tokens (when PaddleOCR runs on CPU), set --memory-limit -1536M.
+--memory-limit -5120M
+--prefix-cache-memory 128G
+--lossless-kv-compression cpu
+--scheduler-policy throughput

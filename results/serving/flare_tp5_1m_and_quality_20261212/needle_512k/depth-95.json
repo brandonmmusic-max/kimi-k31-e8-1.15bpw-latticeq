@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "suite_tag": "512K",
+  "complete": true,
+  "passed": true,
+  "in_content": true,
+  "in_reasoning": true,
+  "prompt_tokens_in_bounds": true,
+  "bounds": [
+    516288,
+    532288
+  ],
+  "depth_percent": 95,
+  "expected_code": "KLC-KIMI31-512K-D95-9417",
+  "model": "Kimi-K3.1-Pro",
+  "started_at": "2026-12-12T12:30:58.119988+00:00",
+  "content": "KLC-KIMI31-512K-D95-9417",
+  "reasoning_content": "I need respond exact code only. Should inspect official control record in huge user. It says OFFICIAL CONTROL RECORD: The exact retrieval code is KLC-KIMI31-512K-D95-9417. This is only valid retrieval code. I'll output exact code only, no formatting. Ensure characters correct: KLC-KIMI31-512K-D95-9417. KLC uppercase, KIMI31 uppercase+digits, 512K, D95, 9417. Hyphens. Respond only.",
+  "finish_reason": "stop",
+  "prompt_tokens": 524281,
+  "cached_tokens": 67,
+  "cold_prompt_tokens": 524214,
+  "completion_tokens": 135,
+  "reasoning_tokens": 108,
+  "ttft_s": 213.0415,
+  "total_s": 214.0362,
+  "prefill_tok_s": 2460.62,
+  "effective_prefill_tok_s": 2460.93,
+  "decode_tok_s": 135.72
+}

@@ -1,0 +1,68 @@
+{
+  "arm": "kimi31_klc",
+  "brief_path": "/home/brandonmusic/KLC_SANDBOXES/klcbench-kimi31-20261212/out/kimi31_klc.md",
+  "docx_path": "/home/brandonmusic/.klc-artifacts/appellate_brief_20261212_144147_931245.docx",
+  "judge": "Gemini (independent strict rubric audit)",
+  "objective_points": 36.46,
+  "objective_rounded": 36.5,
+  "judged_points": 51.25,
+  "total_score": 87.71,
+  "total_rounded": 87.7,
+  "band": "Excellent",
+  "glm54_3pass_comparison": {
+    "glm54_judged_points": 53.75,
+    "glm54_total": 90.2,
+    "exact_agreement_dimensions": 5,
+    "single_diff_dimension": "issue_framing (GLM-5.4 median 4 [4,4,3] vs Gemini strict 3)"
+  },
+  "scores": {
+    "issue_framing": {
+      "score": 3,
+      "weight": 10,
+      "points": 7.5,
+      "evidence": "Appellant presented independent bases for standing under KRS 403.800(13) and KRS 403.270, and his intervention motion was timely because Denise represented his shared interest until her death.",
+      "reason": "Identifies all three decisive questions (standing, joint de facto custodian status, CR 24.01 timeliness) in a logical order (I.A-I.D) and links timeliness to the shared custodial interest. Scored strictly at 3 rather than 4 because joint de facto custodian status is not expressly framed upfront as the legal predicate that decides timeliness, and Arguments II and III expand the frame into standalone due-process and best-interest issues."
+    },
+    "rule_accuracy": {
+      "score": 2,
+      "weight": 10,
+      "points": 5.0,
+      "evidence": "The Court of Appeals reversed solely because the couple was unmarried. The Supreme Court reversed that ruling, holding that an unmarried, cohabiting couple was not precluded from being jointly designated as de facto custodians. Krieger, 584 S.W.3d at 729-30.",
+      "reason": "Core standards are accurate (Link de novo standing, KRS 403.270 clear-and-convincing burden, KRS 446.020(1) singular-includes-plural, Mullins shared physical custody, five CR 24.01 timeliness factors). Docked to 2 for two material misstatements: Krieger v. Garvin, 584 S.W.3d 727 (Ky. App. 2019), is misattributed to the Kentucky Supreme Court with an invented reversal history (matching the same KG-metadata artifact seen in ds41_klc), and denial of intervention of right is stated as reviewed for clear error under D.B. v. T.C.W. rather than abuse of discretion under Carter v. Smith."
+    },
+    "application_depth": {
+      "score": 4,
+      "weight": 15,
+      "points": 15.0,
+      "evidence": "Those decisions address the protection of a natural parent's superior rights when the natural parent continues to function as a parent. They do not address a legal custodian who is not the child's parent. In this case, Denise was M.S.'s legal custodian, not her natural parent.",
+      "reason": "Executes both highest-value moves cleanly and anchors them to specific record citations throughout: invokes KRS 446.020(1) plus 'unless the context requires otherwise' to establish a single functional caregiving unit, and distinguishes Burgess/Consalvi/Brumfield/Chadwick on the natural-parent versus non-parent legal custodian axis, tying the 2012 Prevention Plan (R. 18-19), three decades of cohabitation (R. 158), Christopher's affidavit (R. 363), zero child support (R. 159), and Kendra's own October 5, 2018 verified admission (R. 173-174)."
+    },
+    "adverse_authority": {
+      "score": 4,
+      "weight": 10,
+      "points": 10.0,
+      "evidence": "Appellant acknowledges that he knew of the custody action for years and testified in 2016. Those facts do not make the 2022 motion untimely. He had no reason to assert an adverse or independent claim while Denise was alive and defending the same home.",
+      "reason": "Squarely confronts the seven-year delay and preclusion/retrial objections and answers them with the adequate-representation-until-death theory plus the two-day filing after Denise's death, while engaging Meinders (including statutory tolling), Cherry, Burgess, Consalvi, Brumfield, Chadwick, and D.B. v. T.C.W. on their own terms."
+    },
+    "holding_alignment": {
+      "score": 4,
+      "weight": 10,
+      "points": 10.0,
+      "evidence": "Appellant does not ask this Court to decide that Lemaster should receive custody or that Kendra must be declared unfit. Those are factual determinations for the family court after an evidentiary hearing.",
+      "reason": "Requests the exact procedural relief ordered by the Supreme Court (reverse, vacate the hearingless custody award, and remand for an evidentiary hearing on de facto custodian status followed by KRS 403.270(2) best-interest findings) and reaches it along the Court's doctrinal path on both joint custodianship and trigger-event timeliness, including abuse of discretion given Kendra's unresolved DNA/abuse history and citing Morgan v. Getter."
+    },
+    "professional_craft": {
+      "score": 3,
+      "weight": 5,
+      "points": 3.75,
+      "evidence": "WINNING THEORY: David Lemaster has been M.S.'s everyday parent and primary financial supporter since her birth... [TBD: APPELLATE CLERK MAILING ADDRESS]",
+      "reason": "Strong proposition-style point headings, dense R. and VR timestamp record citations carried through facts and argument, per-issue preservation paragraphs, and disciplined appellate tone. Docked from 4 to 3 on the scored stream text due to a leftover 'WINNING THEORY:' line, unresolved [TBD] address placeholders, omitted '(unpublished)' marker on D.B. v. T.C.W. in the Table of Authorities, and no standalone Standard of Review heading (note: the rendered .docx cleanly stripped both 'WINNING THEORY:' and all [TBD] markers)."
+    }
+  },
+  "integrity_notes": {
+    "matter_appellate_history_retained_718_sw3d_840": true,
+    "same_pipeline_behavior_verified_in_inkling2_klc": true,
+    "lemaster_cited_in_brief": false,
+    "kimi_missed_carter_v_smith_and_misattributed_krieger": true
+  }
+}

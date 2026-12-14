@@ -1,0 +1,85 @@
+diff --git a/ignition/preparation/aot.py b/ignition/preparation/aot.py
+index 959cfb71..ded85895 100644
+--- a/ignition/preparation/aot.py
++++ b/ignition/preparation/aot.py
+@@ -1556,8 +1556,11 @@ class ForwardCache:
+         self.options = MappingProxyType(_compile_options(options))
+         properties = torch.cuda.get_device_properties(device)
+         options = {name: value for name, value in self.options.items() if name != 'compile_threads'}
++        # Key by compute capability and SM count rather than marketing product name so
++        # same-silicon variants on one host (e.g. RTX PRO 6000 Workstation + Max-Q)
++        # share one forward cache directory across ranks in _prepare_ranks.
+         key_tail = (options, _b12x_forward_env(), torch_key(), runtime_patches.identity(),
+-                    properties.name, properties.major, properties.minor, properties.multi_processor_count)
++                    properties.major, properties.minor, properties.multi_processor_count)
+         key = hashlib.sha256(pickle.dumps((namespace, *key_tail)))
+         from .source_identity import current_source_roots, forward_source_identity
+ 
+diff --git a/ignition/preparation/core_storage.py b/ignition/preparation/core_storage.py
+index 524189cd..693249ef 100644
+--- a/ignition/preparation/core_storage.py
++++ b/ignition/preparation/core_storage.py
+@@ -965,7 +965,14 @@ class DeviceRegion:
+         handle = C.c_uint64()
+         properties = _Properties(1, 0 if os.name == "nt" else 1, _Location(1, device), None,
+                                  (C.c_ubyte * 8)(0, int(self.gpudirect), 0, 0, 0, 0, 0, 0))
+-        cuda.call("cuMemCreate", C.byref(handle), C.c_size_t(size), C.byref(properties), C.c_uint64(0))
++        try:
++            cuda.call("cuMemCreate", C.byref(handle), C.c_size_t(size), C.byref(properties), C.c_uint64(0))
++        except RuntimeError as error:
++            if "CUDA 2:" not in str(error):
++                raise
++            # Release cached PyTorch transient-pool segments back to the driver before failing.
++            torch.cuda.empty_cache()
++            cuda.call("cuMemCreate", C.byref(handle), C.c_size_t(size), C.byref(properties), C.c_uint64(0))
+         mapped = False
+         try:
+             try:
+diff --git a/ignition/runtime_patches/dynamo.py b/ignition/runtime_patches/dynamo.py
+index 05acf78d..81c96008 100644
+--- a/ignition/runtime_patches/dynamo.py
++++ b/ignition/runtime_patches/dynamo.py
+@@ -3,6 +3,7 @@
+ 
+ """Bind guard-manager lifetime to wrappers and defer input-mutation stream scans."""
+ 
++import dataclasses
+ from functools import wraps
+ 
+ from . import _replace
+@@ -12,6 +13,7 @@ def replacements():
+     from torch._dynamo import exc
+     from torch._dynamo.guards import CheckFunctionManager
+     from torch._dynamo.output_graph import OutputGraph
++    from torch._dynamo.package import SystemInfo
+     from torch._dynamo.symbolic_convert import SpeculationLog
+ 
+     initialize_guards = _replace(CheckFunctionManager.__init__, ((
+@@ -58,10 +60,27 @@ def replacements():
+             )
+         return check_event(self, stream_index)
+ 
++    check_compat = SystemInfo.check_compatibility
++
++    @wraps(check_compat)
++    def check_compatibility(self, other, device_type="cpu"):
++        def _canon(name):
++            return None if name is None else name.replace(" Max-Q ", " ")
++
++        if (
++            device_type in self.CHECK_GPUS
++            and other.gpu_name is not None
++            and self.gpu_name != other.gpu_name
++            and _canon(self.gpu_name) == _canon(other.gpu_name)
++        ):
++            other = dataclasses.replace(other, gpu_name=self.gpu_name)
++        return check_compat(self, other, device_type)
++
+     return [
+         (CheckFunctionManager, "__init__", initialize_guards),
+         (CheckFunctionManager, "id_ref", id_ref),
+         (SpeculationLog, "__init__", initialize_speculation_log),
+         (OutputGraph, "check_input_mutation_on_current_stream", check_input_mutation_on_current_stream),
+         (OutputGraph, "check_event_record_after_input_mutation", check_event_record_after_input_mutation),
++        (SystemInfo, "check_compatibility", check_compatibility),
+     ]

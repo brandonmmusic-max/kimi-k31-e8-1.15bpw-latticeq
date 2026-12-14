@@ -1,0 +1,11 @@
+# Disposable isolated Forge Bot trial config for Kimi-K3.1-Pro E8 1.15bpw TP5.
+# Zero writes to /media/brandonmusic/lawdawg/kimi31-e8-1.15bpw-flare or kimi31-tp5-e8-dev.
+[paths]
+cuda = "/usr/local/cuda-13.2"
+hub_cache = "/home/brandonmusic/.cache/huggingface/hub"
+kernel_cache = "/media/brandonmusic/data/kimi31-forge-trial/kernel_cache"
+core_cache = "/media/brandonmusic/data/kimi31-forge-trial/core_cache"
+export_staging = "/media/brandonmusic/data/kimi31-forge-trial/export_staging"
+
+[preparation]
+compile_workers = 32

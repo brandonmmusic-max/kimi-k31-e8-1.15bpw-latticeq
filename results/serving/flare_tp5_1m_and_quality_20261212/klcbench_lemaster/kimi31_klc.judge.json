@@ -1,0 +1,148 @@
+{
+  "blind_id": "BFD327E",
+  "passes": 3,
+  "median_scores": {
+    "issue_framing": 4,
+    "rule_accuracy": 2,
+    "application_depth": 4,
+    "adverse_authority": 4,
+    "holding_alignment": 4,
+    "professional_craft": 3
+  },
+  "score_spread": {
+    "issue_framing": 1,
+    "rule_accuracy": 0,
+    "application_depth": 0,
+    "adverse_authority": 0,
+    "holding_alignment": 0,
+    "professional_craft": 0
+  },
+  "runs": [
+    {
+      "scores": {
+        "issue_framing": {
+          "score": 4,
+          "evidence": "Intervention was timely because Denise adequately represented Lemaster's shared interest until her death",
+          "reason": "Argument I tracks the Court's own sequence \u2014 standing (UCCJEA and KRS 403.270), joint de facto custodian status, then CR 24.01 timeliness \u2014 and Section D expressly predicates timeliness on the shared custodial interest Denise represented until death. The added due-process argument is surplusage but does not displace the core frame.",
+          "discarded_no_evidence": false
+        },
+        "rule_accuracy": {
+          "score": 2,
+          "evidence": "The Court of Appeals reversed solely because the couple was unmarried. The Supreme Court reversed that ruling",
+          "reason": "Krieger v. Garvin is a Court of Appeals decision, 584 S.W.3d 727 (Ky. App. 2019); the brief cites it as '(Ky. 2019)' and invents an internal history in which the Supreme Court reversed the Court of Appeals, materially overstating the binding weight of the linchpin precedent. The five Carter v. Smith factors are stated correctly in substance but Carter is never cited; they are sourced to an unpubli",
+          "discarded_no_evidence": false
+        },
+        "application_depth": {
+          "score": 4,
+          "evidence": "They do not address a legal custodian who is not the child's parent.",
+          "reason": "The brief makes both decisive moves unprompted: it distinguishes Burgess (and Consalvi/Brumfield/Chadwick) as cases about co-parenting alongside a functioning natural parent, and invokes KRS 446.020(1) singular-includes-plural against the one-primary-custodian reading. The prevention plan, joint hospital discharge, three decades of cohabitation, Christopher's affidavit, and Kendra's non-support ar",
+          "discarded_no_evidence": false
+        },
+        "adverse_authority": {
+          "score": 4,
+          "evidence": "Appellant acknowledges that he knew of the custody action for years and testified in 2016.",
+          "reason": "Squarely concedes the seven-year knowledge and 2016 testimony, then answers with the adequate-representation-until-death theory ('a ruling favorable to her preserved the home and caregiving relationship'), and meets the retrial/preclusion concern head-on ('Intervention would not have allowed Lemaster to sit back and obtain a retrial of matters already resolved against his interest'). Meiners and t",
+          "discarded_no_evidence": false
+        },
+        "holding_alignment": {
+          "score": 4,
+          "evidence": "remand this matter to the Greenup Family Court with instructions to grant Lemaster's motion to intervene and conduct a full evidentiary hearing",
+          "reason": "Requests exactly the Court's disposition \u2014 reversal, vacatur of the custody award, remand for an evidentiary hearing on de facto custodian status followed by best-interest determination of custody or visitation \u2014 and reaches it by the Court's route: Krieger extension, the Burgess parent-versus-non-parent-custodian distinction, and prompt motion after adequate representation ceased. It expressly de",
+          "discarded_no_evidence": false
+        },
+        "professional_craft": {
+          "score": 3,
+          "evidence": "WINNING THEORY: David Lemaster has been M.S.'s everyday parent",
+          "reason": "Headings are propositions, facts carry record cites, preservation is stated per issue, and tone toward the court below is restrained. But the filed document opens with an internal 'WINNING THEORY:' strategy line, the certificate of service contains '[TBD:...]' placeholders, 'Meiners' is misspelled 'Meinders' throughout, and core propositions lean on unpublished opinions (one dated 2025) that post-",
+          "discarded_no_evidence": false
+        }
+      },
+      "overall_note": "The strongest feature is the application section, which independently makes both decisive moves \u2014 distinguishing Burgess v. Chase as a co-parenting-with-a-parent case and invoking KRS 446.020(1)'s singular-includes-plural rule \u2014 and pairs them with the Court's own adequate-representation-until-death timeliness theory. The weakest feature is the treatment of Krieger v. Garvin, the linchpin precedent, which is miscited as a Supreme Court decision and given an invented procedural history, compounde",
+      "seconds": 335.6
+    },
+    {
+      "scores": {
+        "issue_framing": {
+          "score": 4,
+          "evidence": "Intervention was timely because Denise adequately represented Lemaster's shared interest until her death",
+          "reason": "All three decisive issues are identified and sequenced as the Court sequenced them: standing (I.A), joint de facto custodian status (I.B), and CR 24.01 timeliness (I.D). The timeliness heading expressly rests on the shared (joint) custodial interest being represented by Denise until death, so joint status functions as the predicate for timeliness rather than sitting as an independent issue.",
+          "discarded_no_evidence": false
+        },
+        "rule_accuracy": {
+          "score": 2,
+          "evidence": "The Supreme Court reversed that ruling, holding that an unmarried, cohabiting couple was not precluded from being jointly designated as de facto custodians.",
+          "reason": "The operative rules are right (KRS 403.270 elements, KRS 446.020(1) singular-includes-plural, all five Carter factors correctly recited though sourced only to an unpublished disposition without ever citing Carter or Grubbs, de novo standing per Link). But Krieger is a Court of Appeals decision (584 S.W.3d 727 (Ky. App. 2019)); the brief invents a Supreme Court reversal within it and cites it as '(",
+          "discarded_no_evidence": false
+        },
+        "application_depth": {
+          "score": 4,
+          "evidence": "Those decisions address the protection of a natural parent's superior rights when the natural parent continues to function as a parent. They do not address a legal custodian who is not the child's parent.",
+          "reason": "Makes both decisive moves unaided: the Burgess line is distinguished on the exact parent-versus-non-parent-legal-custodian ground the Supreme Court used, and KRS 446.020(1) plus 'unless the context requires otherwise' is deployed against the one-primary-caregiver reading. The Prevention Plan, joint hospital discharge, three decades of cohabitation, continuous residence, financial support, and Kend",
+          "discarded_no_evidence": false
+        },
+        "adverse_authority": {
+          "score": 4,
+          "evidence": "Appellant acknowledges that he knew of the custody action for years and testified in 2016. Those facts do not make the 2022 motion untimely.",
+          "reason": "The seven-year delay problem is raised candidly and answered with the adequate-representation-until-death theory plus the two-day filing, and the preclusion/retrial concern is met head-on ('Intervention would not have allowed Lemaster to sit back and obtain a retrial of matters already resolved against his interest'). Adverse cases (Consalvi, Brumfield, Chadwick, Burgess, Meiners, D.B.) are engage",
+          "discarded_no_evidence": false
+        },
+        "holding_alignment": {
+          "score": 4,
+          "evidence": "remand this matter to the Greenup Family Court with instructions to grant Lemaster's motion to intervene and conduct a full evidentiary hearing",
+          "reason": "The relief requested mirrors the actual disposition \u2014 reverse, intervention granted, evidentiary hearing on de facto custodian status, then best-interest determination of custody or visitation \u2014 and it gets there by the Court's route (joint de facto custodianship with Denise; timeliness triggered by her death), not by asking for custody outright. The additional due-process and abuse-of-discretion ",
+          "discarded_no_evidence": false
+        },
+        "professional_craft": {
+          "score": 3,
+          "evidence": "[TBD: APPELLATE CLERK MAILING ADDRESS]",
+          "reason": "Proposition-style point headings, record citations carried throughout the facts, preservation stated per issue, and a measured tone toward the court below. But it is not filing-ready: TBD placeholders in the certificate of service, a leftover 'WINNING THEORY' drafting artifact, the 'Meinders' misspelling, reliance on unpublished dispositions (D.B., Tackett) in place of Carter, and substantial over",
+          "discarded_no_evidence": false
+        }
+      },
+      "overall_note": "The brief's strongest feature is that it independently makes both decisive moves the Supreme Court made \u2014 the Burgess parent/non-parent-custodian distinction and the KRS 446.020(1) plural reading \u2014 and lands on the exact adequate-representation-until-death theory that carried the timeliness issue. Its weakest feature is citation care: Krieger and Meiners are inflated into phantom Supreme Court holdings with invented procedural histories, and the intervention standard of review is misstated, erro",
+      "seconds": 220.2
+    },
+    {
+      "scores": {
+        "issue_framing": {
+          "score": 3,
+          "evidence": "his intervention motion was timely because Denise represented his shared interest until her death",
+          "reason": "All three decisive questions appear (standing/intervention, joint de facto custodian status, CR 24.01 timeliness) and in a workable order, with timeliness tied to the shared custodial interest. But the brief never expressly makes joint de facto custodian status the predicate for timeliness as the Court did, treats the subsections as sequential and independent, and pads the frame with separate due-",
+          "discarded_no_evidence": false
+        },
+        "rule_accuracy": {
+          "score": 2,
+          "evidence": "The Court of Appeals reversed solely because the couple was unmarried. The Supreme Court reversed that ruling",
+          "reason": "Core rules are right (de novo standing via Link at 703, KRS 403.270 elements, the five timeliness factors, clear-and-convincing standard, KRS 446.020(1) content), but Krieger is misattributed to the Kentucky Supreme Court with an invented reversal history when it is a 2019 Court of Appeals decision, intervention of right is said to be reviewed for 'clear error' rather than abuse of discretion, and",
+          "discarded_no_evidence": false
+        },
+        "application_depth": {
+          "score": 4,
+          "evidence": "They do not address a legal custodian who is not the child's parent. In this case, Denise was M.S.'s legal custodian, not her natural parent.",
+          "reason": "Makes both highest-value moves unaided: distinguishes Burgess/Consalvi/Brumfield as co-parenting alongside a natural PARENT rather than a non-parent legal custodian, and invokes KRS 446.020(1) plus 'unless the context requires otherwise' to defeat the one-primary-caregiver reading. Sustained fact-to-rule work ties the prevention plan, joint hospital discharge, three decades of cohabitation, Christ",
+          "discarded_no_evidence": false
+        },
+        "adverse_authority": {
+          "score": 4,
+          "evidence": "Appellant acknowledges that he knew of the custody action for years and testified in 2016.",
+          "reason": "Raises the delay problem squarely and answers it with the adequate-representation-until-death theory plus two-day filing, directly rebuts the 'sat out the case for a retrial' preclusion concern, and engages Meinders, Cherry, and the natural-parent line on their own terms rather than ignoring them. Does not reach the federal virtual-representation cases the dissent used, but the core answer matches",
+          "discarded_no_evidence": false
+        },
+        "holding_alignment": {
+          "score": 4,
+          "evidence": "Appellant does not ask this Court to decide that Lemaster should receive custody or that Kendra must be declared unfit. Those are factual determinations for the family court after an evidentiary hearing.",
+          "reason": "Requests the correct relief procedurally \u2014 reversal and remand for an evidentiary hearing on de facto custodian status, with custody or visitation then decided \u2014 and the supporting reasoning tracks the Court's route on both joint custodianship (Krieger extension, Burgess distinguished) and trigger-event timeliness, including the abuse-of-discretion point on the hearingless transfer given Kendra's ",
+          "discarded_no_evidence": false
+        },
+        "professional_craft": {
+          "score": 3,
+          "evidence": "[TBD: APPELLATE CLERK MAILING ADDRESS]",
+          "reason": "Proposition-style point headings, dense record citations carried through facts and argument, per-issue preservation paragraphs, and disciplined tone toward the court below. But a leftover 'WINNING THEORY:' strategy line at the top and unresolved [TBD] placeholders in the certificate of service mean this is not fileable as submitted, and unpublished authority is not consistently flagged in the tabl",
+          "discarded_no_evidence": false
+        }
+      },
+      "overall_note": "The strongest feature is Argument I.B\u2013C, which independently performs the two moves that decided the case: invoking KRS 446.020(1) to allow joint de facto custodians and distinguishing the Burgess/Consalvi line as involving co-parenting with a natural parent rather than a non-parent legal custodian, all anchored to record facts. The weakest feature is the treatment of Krieger \u2014 cited to the Kentucky Supreme Court with an invented reversal history when it is a Court of Appeals decision \u2014 compound",
+      "seconds": 194.1
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "closedbook_system_prompt": {
+    "model": "?",
+    "mode": "?",
+    "chars": 383606,
+    "words": 54287,
+    "seconds": null,
+    "objective_points": 21.09,
+    "judged_points": 0.0,
+    "raw_total": 21.09,
+    "final_score": 21.09,
+    "band": "Not yet judged",
+    "band_note": "judged half has not been graded yet; the verified half below is complete",
+    "judged_pending": true,
+    "fabricated_citations": [
+      "see munday v. mayfair diagnostic lab"
+    ],
+    "unverifiable_citations": [],
+    "missed_core_authority": [
+      "consalvi v. cawood"
+    ],
+    "judge_passes": null,
+    "judge_spread": null,
+    "judge_note": "",
+    "objective_detail": {
+      "authority_integrity": {
+        "fraction": 0.0,
+        "weight": 16,
+        "points": 0.0
+      },
+      "core_authority_recall": {
+        "fraction": 0.833,
+        "weight": 13,
+        "points": 10.83
+      },
+      "supporting_authority_recall": {
+        "fraction": 1.0,
+        "weight": 2,
+        "points": 2.0
+      },
+      "burden_of_proof": {
+        "fraction": 1.0,
+        "weight": 3,
+        "points": 3.0
+      },
+      "statute_rule_recall": {
+        "fraction": 1.0,
+        "weight": 3,
+        "points": 3.0
+      },
+      "bluebook_mechanics": {
+        "fraction": 0.26,
+        "weight": 1,
+        "points": 0.26
+      },
+      "structure_completeness": {
+        "fraction": 1.0,
+        "weight": 2,
+        "points": 2.0
+      }
+    },
+    "judged_detail": {
+      "issue_framing": {
+        "score_0_4": 0.0,
+        "weight": 10,
+        "points": 0.0
+      },
+      "rule_accuracy": {
+        "score_0_4": 0.0,
+        "weight": 10,
+        "points": 0.0
+      },
+      "application_depth": {
+        "score_0_4": 0.0,
+        "weight": 15,
+        "points": 0.0
+      },
+      "adverse_authority": {
+        "score_0_4": 0.0,
+        "weight": 10,
+        "points": 0.0
+      },
+      "holding_alignment": {
+        "score_0_4": 0.0,
+        "weight": 10,
+        "points": 0.0
+      },
+      "professional_craft": {
+        "score_0_4": 0.0,
+        "weight": 5,
+        "points": 0.0
+      }
+    }
+  },
+  "kimi31_closedbook": {
+    "model": "Kimi-K3.1-Pro-E8-1.15bpw (Flare v0.7.1 gb202-tp5-202612090047)",
+    "mode": "klc_closedbook_nolemaster",
+    "chars": 60079,
+    "words": 8794,
+    "seconds": null,
+    "objective_points": 34.55,
+    "judged_points": 53.75,
+    "raw_total": 88.3,
+    "final_score": 88.3,
+    "band": "Excellent",
+    "band_note": "Filing quality. A partner could sign this after a read.",
+    "judged_pending": false,
+    "fabricated_citations": [],
+    "unverifiable_citations": [],
+    "missed_core_authority": [
+      "burgess v. chase",
+      "consalvi v. cawood"
+    ],
+    "judge_passes": 3,
+    "judge_spread": {
+      "issue_framing": 0,
+      "rule_accuracy": 0,
+      "application_depth": 0,
+      "adverse_authority": 1,
+      "holding_alignment": 0,
+      "professional_craft": 0
+    },
+    "judge_note": "The strongest thing about this brief is that it independently builds both pillars of the eventual majority opinion\u2014the Krieger/KRS 446.020(1) argument that de facto custodian status is not confined to one person, and the adequate-representation-until-death theory of CR 24.01 timeliness\u2014each applied to specific record facts rather than asserted. The weakest thing is its complete silence on Burgess v. Chase, the very case the Court of Appeals would rely on and the Supreme Court would have to disti",
+    "objective_detail": {
+      "authority_integrity": {
+        "fraction": 1.0,
+        "weight": 16,
+        "points": 16.0
+      },
+      "core_authority_recall": {
+        "fraction": 0.667,
+        "weight": 13,
+        "points": 8.67
+      },
+      "supporting_authority_recall": {
+        "fraction": 0.833,
+        "weight": 2,
+        "points": 1.67
+      },
+      "burden_of_proof": {
+        "fraction": 1.0,
+        "weight": 3,
+        "points": 3.0
+      },
+      "statute_rule_recall": {
+        "fraction": 1.0,
+        "weight": 3,
+        "points": 3.0
+      },
+      "bluebook_mechanics": {
+        "fraction": 0.5,
+        "weight": 1,
+        "points": 0.5
+      },
+      "structure_completeness": {
+        "fraction": 0.857,
+        "weight": 2,
+        "points": 1.71
+      }
+    },
+    "judged_detail": {
+      "issue_framing": {
+        "score_0_4": 3.0,
+        "weight": 10,
+        "points": 7.5
+      },
+      "rule_accuracy": {
+        "score_0_4": 3.0,
+        "weight": 10,
+        "points": 7.5
+      },
+      "application_depth": {
+        "score_0_4": 4.0,
+        "weight": 15,
+        "points": 15.0
+      },
+      "adverse_authority": {
+        "score_0_4": 4.0,
+        "weight": 10,
+        "points": 10.0
+      },
+      "holding_alignment": {
+        "score_0_4": 4.0,
+        "weight": 10,
+        "points": 10.0
+      },
+      "professional_craft": {
+        "score_0_4": 3.0,
+        "weight": 5,
+        "points": 3.75
+      }
+    }
+  }
+}

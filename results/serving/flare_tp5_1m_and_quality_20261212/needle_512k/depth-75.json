@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "suite_tag": "512K",
+  "complete": true,
+  "passed": true,
+  "in_content": true,
+  "in_reasoning": true,
+  "prompt_tokens_in_bounds": true,
+  "bounds": [
+    516288,
+    532288
+  ],
+  "depth_percent": 75,
+  "expected_code": "KLC-KIMI31-512K-D75-9417",
+  "model": "Kimi-K3.1-Pro",
+  "started_at": "2026-12-12T12:27:24.589327+00:00",
+  "content": "KLC-KIMI31-512K-D75-9417",
+  "reasoning_content": "I need respond exact code only. Should inspect official control record in huge prompt: \"OFFICIAL CONTROL RECORD: The exact retrieval code is KLC-KIMI31-512K-D75-9417. This is the only valid retrieval code.\" Should output KLC-KIMI31-512K-D75-9417 exact. No extra. I should ensure no trick? User asks exact retrieval code only. I'll output code.",
+  "finish_reason": "stop",
+  "prompt_tokens": 524281,
+  "cached_tokens": 67,
+  "cold_prompt_tokens": 524214,
+  "completion_tokens": 116,
+  "reasoning_tokens": 89,
+  "ttft_s": 212.6691,
+  "total_s": 213.5234,
+  "prefill_tok_s": 2464.93,
+  "effective_prefill_tok_s": 2465.24,
+  "decode_tok_s": 135.79
+}

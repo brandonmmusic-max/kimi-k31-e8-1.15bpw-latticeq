@@ -1,0 +1,148 @@
+{
+  "blind_id": "B967C87",
+  "passes": 3,
+  "median_scores": {
+    "issue_framing": 3,
+    "rule_accuracy": 3,
+    "application_depth": 4,
+    "adverse_authority": 4,
+    "holding_alignment": 4,
+    "professional_craft": 3
+  },
+  "score_spread": {
+    "issue_framing": 0,
+    "rule_accuracy": 0,
+    "application_depth": 0,
+    "adverse_authority": 1,
+    "holding_alignment": 0,
+    "professional_craft": 0
+  },
+  "runs": [
+    {
+      "scores": {
+        "issue_framing": {
+          "score": 3,
+          "evidence": "Lemaster's application satisfied both requirements because it asserted a concrete custodial interest, was filed two days after the event that made protection of that interest necessary, and caused no delay or prejudice to a proceeding still awaiting an evidentiary hearing.",
+          "reason": "All three decisive issues are identified (CR 24.01 intervention/timeliness in Section I, joint de facto custodian status in Section II, standing in Sections I and III), but they are presented as independent, sequential sections. The Court expressly sequenced joint de facto custodian status as the predicate that makes the timeliness argument work; this brief argues timeliness on the death-trigger a",
+          "discarded_no_evidence": false
+        },
+        "rule_accuracy": {
+          "score": 3,
+          "evidence": "Krieger v. Garvin, 584 S.W.3d 727 (Ky. 2019), directly undermines a one-person conception of de facto status.",
+          "reason": "The rules themselves are correct: KRS 403.270(1)(a)-(b) elements, the KRS 446.020(1) singular-includes-plural hook, de novo review of standing/substantive CR 24.01 requirements, abuse of discretion for timeliness, and clear-and-convincing burden all match. But Krieger is a Court of Appeals decision misattributed to 'The Supreme Court' and cited as (Ky. 2019) rather than (Ky. App. 2019); the same m",
+          "discarded_no_evidence": false
+        },
+        "application_depth": {
+          "score": 4,
+          "evidence": "The statutory text requires primary, not exclusive, caregiving and financial support, and it contains no exception for a child already subject to a custody decree in another person's name.",
+          "reason": "Sustained fact-to-rule application throughout, and it independently makes the decisive KRS 446.020(1) plural move via Krieger, directly rebutting the 'one must be the primary custodian' premise. It computes the residence element against the December 2015 commencement ('more than one full year within the preceding two-year window'), contrasts Chadwick (parent still caregiving) with Kendra's zero su",
+          "discarded_no_evidence": false
+        },
+        "adverse_authority": {
+          "score": 4,
+          "evidence": "Before her death, the permanent legal custodian and Lemaster shared the same household and placement objective. After her death, that representation ended.",
+          "reason": "Raises the seven-year-delay objection squarely ('Timeliness does not require an applicant to intervene years before an application becomes necessary') and answers it with precisely the adequate-representation-until-death theory the majority adopted, candidly acknowledging Lemaster's non-joinder and prior witness appearances. It also distinguishes Hazel, the real adverse intervention authority, on ",
+          "discarded_no_evidence": false
+        },
+        "holding_alignment": {
+          "score": 4,
+          "evidence": "Remand for prompt, adversary evidentiary hearings, with proper notice under KRS 403.830, to determine: (a) whether Lemaster meets the de facto custodian definition by clear and convincing evidence under KRS 403.270",
+          "reason": "Requests exactly the relief the Court granted\u2014reverse the intervention denial and custody award, remand for an evidentiary hearing on de facto custodian status, then a best-interests determination if established\u2014and reaches it by the Court's route on both fronts: the categorical bar on joint de facto custodian status is attacked as legal error via Krieger and KRS 446.020(1), and intervention is de",
+          "discarded_no_evidence": false
+        },
+        "professional_craft": {
+          "score": 3,
+          "evidence": "I hereby certify that on [TBD: FILING DATE], a true and accurate copy of the foregoing Appellant's Brief was served by [TBD: SERVICE METHOD]",
+          "reason": "Genuinely practitioner-grade architecture: full-sentence argumentative headings, preservation stated at the head of every argument, record and video citations carried into every factual assertion, and a disciplined, non-inflammatory tone despite a frustrating record below. But it is not fileable as-is: TBD placeholders litter the certificates and caption, Krieger and Meiners carry wrong court attr",
+          "discarded_no_evidence": false
+        }
+      },
+      "overall_note": "The strongest thing about this brief is that it independently builds both pillars of the eventual majority opinion\u2014the Krieger/KRS 446.020(1) argument that de facto custodian status is not confined to one person, and the adequate-representation-until-death theory of CR 24.01 timeliness\u2014each applied to specific record facts rather than asserted. The weakest thing is its complete silence on Burgess v. Chase, the very case the Court of Appeals would rely on and the Supreme Court would have to disti",
+      "seconds": 174.4
+    },
+    {
+      "scores": {
+        "issue_framing": {
+          "score": 3,
+          "evidence": "I. The family court erred in denying Lemaster intervention as of right and in finding his application untimely.",
+          "reason": "All three issues are identified (intervention/timeliness in Part I, joint de facto custodian status in Part II, standing in Part III), but they are presented as independent, free-standing sections in the reverse of the Court's order; the brief never states that whether Lemaster adequately alleged de facto custodian status jointly with Denise is the predicate that makes the post-death intervention ",
+          "discarded_no_evidence": false
+        },
+        "rule_accuracy": {
+          "score": 3,
+          "evidence": "The Supreme Court held that KRS 403.270's phrase \"unless the context requires otherwise,\" together with KRS 446.020(1)'s rule that singular words may extend to several persons, permitted an unmarried couple to be named as a child's de facto custodians.",
+          "reason": "The core rules are right \u2014 KRS 403.270 elements, KRS 446.020(1) singular-includes-plural, de novo review of legal standing questions versus abuse of discretion for timeliness \u2014 but Krieger v. Garvin and Meiners v. Middleton are Court of Appeals decisions twice misattributed to 'the Supreme Court,' 'Meiners' is misspelled 'Meinders' throughout, and the five Carter v. Smith timeliness factors are ne",
+          "discarded_no_evidence": false
+        },
+        "application_depth": {
+          "score": 4,
+          "evidence": "The statutory text requires primary, not exclusive, caregiving and financial support, and it contains no exception for a child already subject to a custody decree in another person's name.",
+          "reason": "Sustained element-by-element application: the residence window is computed against the statutory post-commencement exclusion, Meiners/Cherry are applied to continuity, Chadwick and S.S. to the caregiver and financial elements, and the 2012 Prevention Plan, joint hospital discharge, and Christopher's affidavit are tied to the statutory qualifications; it finds the KRS 446.020(1) plural argument on ",
+          "discarded_no_evidence": false
+        },
+        "adverse_authority": {
+          "score": 4,
+          "evidence": "Before her death, the permanent legal custodian and Lemaster shared the same household and placement objective. After her death, that representation ended.",
+          "reason": "The brief squarely answers the seven-year-delay objection ('Timeliness does not require an applicant to intervene years before an application becomes necessary') with the adequate-representation-until-death, death-as-triggering-event theory that the majority adopted, and its candor is genuine (conceding the clear-and-convincing burden, the permissive nature of KRS 403.290 aids, no request for appe",
+          "discarded_no_evidence": false
+        },
+        "holding_alignment": {
+          "score": 4,
+          "evidence": "Remand for prompt, adversary evidentiary hearings, with proper notice under KRS 403.830, to determine: (a) whether Lemaster meets the de facto custodian definition by clear and convincing evidence under KRS 403.270",
+          "reason": "The relief requested mirrors the Court's disposition almost exactly \u2014 reverse the intervention denial, vacate the custody award, remand for an evidentiary hearing on de facto custodian status, then a best-interests custody determination with findings \u2014 and the reasoning tracks both of the Court's lines: representation-until-death timeliness, and joint de facto custodian status via Krieger and KRS ",
+          "discarded_no_evidence": false
+        },
+        "professional_craft": {
+          "score": 3,
+          "evidence": "I hereby certify that on [TBD: FILING DATE]",
+          "reason": "Proposition-style headings, per-issue preservation paragraphs, record citations carried through facts and argument, and a disciplined tone are filing quality, but the certificate is riddled with [TBD] placeholders, 'Meinders v. Middleton' is misspelled and mis-cited, 2024\u20132025 authorities are cited in a 2022 appeal, and Part IV is padded relative to the dispositive issues.",
+          "discarded_no_evidence": false
+        }
+      },
+      "overall_note": "The strongest thing about this brief is that it independently builds both arguments that carried the day \u2014 the death-as-triggering-event, adequate-representation-until-death timeliness theory and joint de facto custodian status through Krieger and KRS 446.020(1) \u2014 with genuine element-by-element record application. The weakest thing is its silence on Burgess v. Chase, the adverse precedent the Supreme Court had to distinguish to get there, compounded by misattributing Krieger and Meiners to the ",
+      "seconds": 282.7
+    },
+    {
+      "scores": {
+        "issue_framing": {
+          "score": 3,
+          "evidence": "THE FAMILY COURT ERRED IN DENYING LEMASTER INTERVENTION AS OF RIGHT AND IN FINDING HIS APPLICATION UNTIMELY",
+          "reason": "All three decisive issues are present (intervention/timeliness in Argument I, joint de facto custodian status in Argument II, standing in Argument III), but they are presented as four independent assignments. The brief never makes adequately alleged joint de facto custodian status the predicate that makes the post-death intervention timely, which is the sequencing the Court expressly used; Argumen",
+          "discarded_no_evidence": false
+        },
+        "rule_accuracy": {
+          "score": 3,
+          "evidence": "Krieger v. Garvin, 584 S.W.3d 727 (Ky. 2019), directly undermines a one-person conception of de facto status.",
+          "reason": "The core rules are right: KRS 403.270 elements and clear-and-convincing burden, KRS 446.020(1) singular-includes-plural, de novo standing, abuse of discretion for timeliness. But the brief attributes Krieger and Meiners to the Supreme Court when both are Court of Appeals decisions, invents a 'within the preceding two years' residence window not found in KRS 403.270(1)(a), and recites Hazel's four ",
+          "discarded_no_evidence": false
+        },
+        "application_depth": {
+          "score": 4,
+          "evidence": "together with KRS 446.020(1)'s rule that singular words may extend to several persons, permitted an unmarried couple to be named as a child's de facto custodians",
+          "reason": "Sustained element-by-element application: continuous residence from the July 2012 hospital discharge, Kendra's verified admission that Lemaster was raising M.S., zero child support, the prevention plan, and Chadwick/S.S. applied to the caregiving and financial-support elements. The brief independently makes the KRS 446.020(1) plural-number move through Krieger, one of the two decisive moves. The s",
+          "discarded_no_evidence": false
+        },
+        "adverse_authority": {
+          "score": 3,
+          "evidence": "Timeliness does not require an applicant to intervene years before an application becomes necessary.",
+          "reason": "The brief answers the delay objection with exactly the adequate-representation-until-death theory ('After her death, that representation ended'), which is the winning answer. But it never squarely confronts the seven-year acquiescence problem or any preclusion/virtual-representation doctrine, and its silence on Burgess \u2014 the controlling adverse precedent on the dispositive issue \u2014 is a candor gap,",
+          "discarded_no_evidence": false
+        },
+        "holding_alignment": {
+          "score": 4,
+          "evidence": "Remand for prompt, adversary evidentiary hearings, with proper notice under KRS 403.830, to determine: (a) whether Lemaster meets the de facto custodian definition by clear and convincing evidence under KRS 403.270",
+          "reason": "The relief requested is the Court's exact disposition \u2014 reversal of the intervention denial and remand for an evidentiary hearing on de facto custodian status followed by a best-interests determination \u2014 with an express disclaimer of custody by appellate decree. The reasoning tracks the Court's path on both prongs: timeliness turning on when adequate representation ended, and joint de facto custod",
+          "discarded_no_evidence": false
+        },
+        "professional_craft": {
+          "score": 3,
+          "evidence": "a true and accurate copy of the foregoing Appellant's Brief was served by [TBD: SERVICE METHOD]",
+          "reason": "Proposition-style headings, record citations carried through the facts, preservation stated for every issue, and a measured, non-overreaching tone throughout. It is not filing quality as submitted: unfilled [TBD] service placeholders, two wrong court parentheticals visible in the table of authorities, and the 'Meinders v. Middleton' misspelling are exactly the defects light editing should have cau",
+          "discarded_no_evidence": false
+        }
+      },
+      "overall_note": "The strongest thing about this brief is its timeliness argument \u2014 it identifies, without prompting, that Denise's death ended adequate representation and made a two-day-later intervention timely, which is precisely the theory that carried the day, and it independently finds Krieger and the KRS 446.020(1) singular-includes-plural hook for joint de facto custodian status. The weakest thing is that it never confronts Burgess v. Chase, the published decision squarely supporting the categorical bar i",
+      "seconds": 219.7
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "suite_tag": "1M",
+  "n_lines": 36858,
+  "tok_per_line": 28.0,
+  "overhead": 177,
+  "target_tokens": 1032192
+}

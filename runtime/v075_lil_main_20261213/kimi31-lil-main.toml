@@ -1,0 +1,11 @@
+# Dedicated upstream-main (b38e7c7a / 5f5c3325 / 5f0bd6b1f) export configuration
+# for Kimi-K3.1-Pro E8 1.15bpw TP=5/DCP=5.
+[paths]
+cuda = "/usr/local/cuda-13.2"
+hub_cache = "/home/brandonmusic/.cache/huggingface/hub"
+kernel_cache = "/media/brandonmusic/data/kimi31-e8-lil-main-20261213/kc"
+core_cache = "/media/brandonmusic/data/kimi31-e8-lil-main-20261213/packages"
+export_staging = "/media/brandonmusic/data/kimi31-e8-lil-main-20261213/staging"
+
+[preparation]
+compile_workers = 44

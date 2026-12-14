@@ -1,0 +1,12 @@
+{
+  "repo": "brandonmusic/Kimi-K3.1-Pro-E8-1.15bpw",
+  "package": "gb202-tp5-202612131435",
+  "gb202_commit": "67119797e4a9a3c4c49f026e3add3773fe7c7cfb",
+  "main_commit": "82863384825cb5174db86e74ca5e306512754118",
+  "core_sha256": "8880705b91dac4ef13e96f5ef2c553d9aaba8ffbb9930fd56c34c81b44867b34",
+  "linked_companions": 490,
+  "changed_companions_uploaded": 20,
+  "anonymous_verified_main": true,
+  "anonymous_verified_stock": true,
+  "timestamp": "2026-12-13T10:23:37-0500"
+}

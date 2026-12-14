@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "suite_tag": "1M",
+  "complete": true,
+  "passed": true,
+  "in_content": true,
+  "in_reasoning": true,
+  "prompt_tokens_in_bounds": true,
+  "bounds": [
+    1022192,
+    1042192
+  ],
+  "depth_percent": 5,
+  "expected_code": "KLC-KIMI31-1M-D05-9417",
+  "model": "Kimi-K3.1-Pro",
+  "started_at": "2026-12-12T12:34:46.441054+00:00",
+  "content": "KLC-KIMI31-1M-D05-9417",
+  "reasoning_content": "I need respond exact code only. Should inspect prompt official control record code: KLC-KIMI31-1M-D05-9417. Respond only code no extra. Ensure exact capitalization hyphens. KLC-KIMI31-1M-D05-9417.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1032201,
+  "cached_tokens": 67,
+  "cold_prompt_tokens": 1032134,
+  "completion_tokens": 84,
+  "reasoning_tokens": 57,
+  "ttft_s": 493.2461,
+  "total_s": 493.9402,
+  "prefill_tok_s": 2092.53,
+  "effective_prefill_tok_s": 2092.67,
+  "decode_tok_s": 121.03
+}

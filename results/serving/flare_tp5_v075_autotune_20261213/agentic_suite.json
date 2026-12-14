@@ -1,0 +1,249 @@
+{
+ "chat two turns": [
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 5.4,
+   "turns": [
+    "chat:text(22)",
+    "chat:text(35)"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 3.5,
+   "turns": [
+    "chat:text(22)",
+    "chat:text(26)"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 3.3,
+   "turns": [
+    "chat:text(22)",
+    "chat:text(35)"
+   ]
+  }
+ ],
+ "responses two turns": [
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 3.8,
+   "turns": [
+    "responses:reasoning,message",
+    "responses:reasoning,message"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 2.3,
+   "turns": [
+    "responses:reasoning,message",
+    "responses:reasoning,message"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 1.8,
+   "turns": [
+    "responses:reasoning,message",
+    "responses:reasoning,message"
+   ]
+  }
+ ],
+ "chat tool round trip": [
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 5.0,
+   "turns": [
+    "chat:tool_calls=get_weather",
+    "chat:text(60)",
+    "chat:text(149)"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 3.8,
+   "turns": [
+    "chat:tool_calls=get_weather",
+    "chat:text(79)",
+    "chat:text(178)"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 3.4,
+   "turns": [
+    "chat:tool_calls=get_weather",
+    "chat:text(60)",
+    "chat:text(192)"
+   ]
+  }
+ ],
+ "responses tool round trip": [
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 3.8,
+   "turns": [
+    "responses:reasoning,function_call=get_weather",
+    "responses:reasoning,message",
+    "responses:reasoning,message"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 3.6,
+   "turns": [
+    "responses:reasoning,function_call=get_weather",
+    "responses:reasoning,message",
+    "responses:reasoning,message"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 3.4,
+   "turns": [
+    "responses:reasoning,function_call=get_weather",
+    "responses:reasoning,message",
+    "responses:reasoning,message"
+   ]
+  }
+ ],
+ "responses tool error result": [
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 4.6,
+   "turns": [
+    "responses:reasoning,function_call=get_weather",
+    "responses:reasoning,function_call=get_weather",
+    "responses:reasoning,function_call=get_weather"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 3.2,
+   "turns": [
+    "responses:reasoning,function_call=get_weather",
+    "responses:reasoning,message",
+    "responses:reasoning,function_call=get_weather"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 6.5,
+   "turns": [
+    "responses:reasoning,function_call=get_weather",
+    "responses:reasoning,function_call=get_weather",
+    "responses:reasoning,message"
+   ]
+  }
+ ],
+ "responses custom (free-text) tool": [
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 1.9,
+   "turns": [
+    "responses:reasoning,custom_tool_call=apply_patch",
+    "responses:reasoning,message"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 1.6,
+   "turns": [
+    "responses:reasoning,custom_tool_call=apply_patch",
+    "responses:reasoning,message"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 2.0,
+   "turns": [
+    "responses:reasoning,custom_tool_call=apply_patch",
+    "responses:reasoning,message"
+   ]
+  }
+ ],
+ "chat parallel tool calls": [
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 1.1,
+   "turns": [
+    "chat:tool_calls=get_weather,get_weather"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 1.4,
+   "turns": [
+    "chat:tool_calls=get_weather,get_weather"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 0.9,
+   "turns": [
+    "chat:tool_calls=get_weather,get_weather"
+   ]
+  }
+ ],
+ "edge cases": [
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 6.8,
+   "turns": [
+    "chat:text(22)",
+    "chat:text(29)",
+    "chat:text(26)",
+    "chat:text(22)",
+    "responses:reasoning,message"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 8.3,
+   "turns": [
+    "chat:text(22)",
+    "chat:text(29)",
+    "chat:text(26)",
+    "chat:text(22)",
+    "responses:reasoning,message"
+   ]
+  },
+  {
+   "ok": true,
+   "errors": [],
+   "seconds": 9.6,
+   "turns": [
+    "chat:text(22)",
+    "chat:text(29)",
+    "chat:text(26)",
+    "chat:text(22)",
+    "responses:reasoning,message"
+   ]
+  }
+ ]
+}

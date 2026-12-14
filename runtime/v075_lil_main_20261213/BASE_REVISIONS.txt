@@ -1,0 +1,28 @@
+# Base commits and commit history for the 2026-12-13 TP=5 E8->FP4 runtime build
+
+## fi
+base: 5f0bd6b1fc6f4483a6195d60f27f549f269bd3cb
+head: 597e089e6016dc7c2e8a47f869908cf2f6507e3c
+597e089e perf(b12x): add NVFP4->MXFP8 prefill expansion, compressed CE DMA RS/AG, TP5 fused RO epilogues, E8 PDL, and TC bf16_gemv
+a1132b8e perf(b12x/gemm,dsa): add lossless NVFP4 A16 prefill dequant GEMM and extend GLM32 fused indexer to M<=32
+d72bacd6 perf(b12x/moe): optimize SM120 E8->FP4 grouped MoE for mid-batch decode and prefill
+d1247ab1 perf(b12x/comm): enable TP5/DCP5 fast PCIe collectives, CE DMA ring, and interleaved top-k
+e16c14c4 b12x(e8_fp4_moe): chunk SM120 tile packing directly into caller-allocated storage
+fa8d4286 feat(b12x): rebase SM120 E8->FP4 MoE kernels and PCIe TP5/DCP5 support onto 1a4ac8ba6
+
+## hi
+base: b38e7c7a346d2f538f7977922294ec71a06c4b5c
+head: a87d25650429ffabbfc83214eca5618c92400026
+a87d2565 fix(ignition): preserve mixed-GB202 AOT/dynamo compatibility and CoreStorage OOM retry
+
+## hr
+base: 5f5c3325da069790fdf19c337bf38f18a7e6b644
+head: be39a15575d4361f49ed109e04a9cc31354c781b
+be39a155 perf(kimi3/tp5): enable row-sharded prefill over i8_ring CE DMA, TP5 fused RO epilogues, M=32 MXFP8 TC, and 400W shared ranges
+1675b05c kimi3(bootstrap): keep candidate_owners gated on autotune_effort != "off" on DCP=5
+2a04f088 kimi3(tp5): enable CE DMA prefill pipelining, DCP5 candidate owners, multi-CTA route gather, and E8 reserve_sms
+0700f165 kimi3(bootstrap): pass allow_pinned=True on preparation and tuning transient scopes
+c3d48c95 dflash2(conv): accept padded gathered channel widths in PreparedGroupedConvolution
+ab68e5bb kimi3(weights): keep SharedColumnReads barriers lockstep on tail-padded TP5 columns
+0d6326ad kimi3(e8_fp4): pack Contract C layers directly into persistent storage
+cea21cbd feat(kimi31): rebase TP5/DCP5 E8->FP4 Opt B++ recipe and components onto f1452173

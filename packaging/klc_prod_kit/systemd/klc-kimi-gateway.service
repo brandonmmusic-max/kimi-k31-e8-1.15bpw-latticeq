@@ -1,0 +1,20 @@
+[Unit]
+Description=KLC Kimi-K3.1-Pro Compatibility Gateway (127.0.0.1:8000 -> Flare :8009)
+Documentation=file:///home/brandonmusic/KLC_SANDBOXES/kimi31-klc-prod-kit/README.md
+After=network-online.target
+PartOf=klc-deepseek-prod.service
+
+[Service]
+Type=simple
+Environment=KIMI_GW_HOST=127.0.0.1
+Environment=KIMI_GW_PORT=8000
+Environment=KIMI_UPSTREAM_URL=http://127.0.0.1:8009
+Environment=KIMI_CANONICAL_MODEL=Kimi-K3.1-Pro
+Environment=KIMI_MODEL_ALIASES=klc-v4.1-flash,Kimi-K3.1-Pro
+Environment=KIMI_XTML_RETRIES=2
+ExecStart=/home/brandonmusic/klc-env/bin/python -u /home/brandonmusic/KLC_SANDBOXES/kimi31-klc-prod-kit/kimi_prod_gateway.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,143 @@
+{
+  "checkpoint": "/media/brandonmusic/data/kimi31-e8-1.15bpw-snapshot",
+  "deadline_s": 1200.0,
+  "timed_out": false,
+  "returncode": -11,
+  "export_elapsed_s": 893.508,
+  "export_elapsed_min": 14.89,
+  "total_window_s": 1210.2,
+  "mems_after_stop_mib": [
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "prod_restored": false,
+  "prod_restore_s": 300.06,
+  "prod_ready_detail": "<urlopen error [Errno 111] Connection refused>",
+  "selection_cache_records": 562,
+  "selection_cache_identity": {
+    "compute_capability": [
+      12,
+      0
+    ],
+    "fasttune_topk": 8,
+    "l2_cache_bytes": 134217728,
+    "measurement": "stream_gated_events_v3",
+    "namespace": {
+      "numerical_policy": "default",
+      "workload_schema": "kimi3"
+    },
+    "power_limit_bucket_w": 450,
+    "schema_version": 23,
+    "sm_count": 188,
+    "tuning_cache_version": 1
+  },
+  "ledger_breakdown": {
+    "db_files": [
+      "/media/brandonmusic/data/kimi31-forge-trial/kernel_cache/b12x/preparation/0d4ed535a01bde6439b311c3e8a4fdf5c03d8c93c604cfd4c5d5a3f656babbcd.progress.sqlite3",
+      "/media/brandonmusic/data/kimi31-forge-trial/kernel_cache/b12x/preparation/1b8ea6382025211d796a25a636a1eee2b9f610b96f4235fe5fd1f5dff12011c7.progress.sqlite3",
+      "/media/brandonmusic/data/kimi31-forge-trial/kernel_cache/b12x/preparation/57d11ca9ccdf0d98492f269e510e17a181c4924f32c0087566273b145bdbc475.progress.sqlite3",
+      "/media/brandonmusic/data/kimi31-forge-trial/kernel_cache/b12x/preparation/d8b7e8c56baea36a750dc49f6ef93f6c0dfe9581881663784bbf95996b4baa0d.progress.sqlite3"
+    ],
+    "total": {
+      "queries": 2716,
+      "total_s": 1037.743,
+      "compile_s": 32.461,
+      "prepare_s": 223.272,
+      "measure_s": 660.81,
+      "measured_candidates": 19807
+    },
+    "by_component": {
+      "comm.pcie": {
+        "queries": 631,
+        "total_s": 752.824,
+        "compile_s": 11.752,
+        "prepare_s": 134.4,
+        "measure_s": 524.164,
+        "measured_candidates": 4827
+      },
+      "gemm.blockscaled_precision": {
+        "queries": 1195,
+        "total_s": 144.145,
+        "compile_s": 19.853,
+        "prepare_s": 38.804,
+        "measure_s": 55.42,
+        "measured_candidates": 8955
+      },
+      "gemm.bf16_gemv": {
+        "queries": 630,
+        "total_s": 50.793,
+        "compile_s": 0.725,
+        "prepare_s": 12.725,
+        "measure_s": 31.733,
+        "measured_candidates": 4630
+      },
+      "attention.varlen": {
+        "queries": 25,
+        "total_s": 47.536,
+        "compile_s": 0.009,
+        "prepare_s": 11.193,
+        "measure_s": 36.05,
+        "measured_candidates": 200
+      },
+      "attention.gdn": {
+        "queries": 110,
+        "total_s": 15.922,
+        "compile_s": 0.025,
+        "prepare_s": 11.828,
+        "measure_s": 2.935,
+        "measured_candidates": 220
+      },
+      "attention.mla": {
+        "queries": 90,
+        "total_s": 14.732,
+        "compile_s": 0.04,
+        "prepare_s": 6.945,
+        "measure_s": 6.8,
+        "measured_candidates": 720
+      },
+      "sequence.kda_prefill": {
+        "queries": 30,
+        "total_s": 10.268,
+        "compile_s": 0.055,
+        "prepare_s": 7.209,
+        "measure_s": 2.421,
+        "measured_candidates": 240
+      },
+      "comm.interleaved_record_stage": {
+        "queries": 5,
+        "total_s": 1.523,
+        "compile_s": 0.002,
+        "prepare_s": 0.167,
+        "measure_s": 1.287,
+        "measured_candidates": 15
+      }
+    }
+  },
+  "milestones": [
+    "[+    0.14s] [ STARTED  ] Resolve checkpoint.",
+    "[+    0.14s] [    OK    ] Resolve checkpoint.  kimi-k3.1-pro \u00b7 /media/brandonmusic/dat\u2026  0.0s",
+    "[+    0.14s] [ STARTED  ] Select GPUs.",
+    "[+    0.24s] [    OK    ] Select GPUs.  GPUs 0-4 \u00b7 concurrency 8 \u00b7 images 4 \u00b7 up to 7 \u2026  0.1s",
+    "[+    4.86s] [ STARTED  ] Connect tensor-parallel ranks.",
+    "[+    9.35s] [    OK    ] Connect tensor-parallel ranks.  4.5s",
+    "[+    9.35s] [ STARTED  ] Inspect checkpoint.",
+    "[+    9.36s] [    OK    ] Inspect checkpoint.  0.0s",
+    "[+    9.39s] [ STARTED  ] Load weights.",
+    "[+  313.59s] [    OK    ] Load weights.  304.2s",
+    "[+  314.37s] [ STARTED  ] Load weights.",
+    "[+  315.10s] [    OK    ] Load weights.  0.7s",
+    "[+  315.43s] [ STARTED  ] Load draft weights.",
+    "[+  317.37s] [    OK    ] Load draft weights.  1.9s",
+    "[+  317.70s] [ STARTED  ] Allocate model state.",
+    "[+  318.18s] [    OK    ] Allocate model state.  0.5s",
+    "[+  318.24s] [ STARTED  ] Construct graph catalog.",
+    "[+  409.68s] [    OK    ] Construct graph catalog.  58/58  91.4s",
+    "[+  409.68s] [ STARTED  ] Prepare and tune kernels.",
+    "[+  766.91s] b12x ready comm.pcie: 751/751 ready, candidates 5/5 prepared, rank 0 batch 5, 3926 measured, 0 cached, 87 restored, 0 rejected, 283 compilations, 5:35",
+    "[+  848.33s] [    OK    ] Prepare and tune kernels.  438.6s",
+    "[+  854.24s] [ STARTED  ] Tune four-row reduction epilogues."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "repo": "brandonmusic/Kimi-K3.1-Pro-E8-1.15bpw",
+  "revision": "gb202-tp4-offload",
+  "package": "gb202-tp4-202612132237",
+  "branch_commit": "9f2fc8c6f06b348f0238aa5a3e62acb2398f08a5",
+  "main_commit": "1a4825357f413210ea1fdbddddceaa65494ff60e",
+  "core_sha256": "477444ab6a1ef35843b3e291c625d33d75f015fa620f79ea3352620905507928",
+  "linked_companions": 500,
+  "weight_batches": 30,
+  "anonymous_verified": true,
+  "timestamp": "2026-12-13T20:30:56-0500"
+}

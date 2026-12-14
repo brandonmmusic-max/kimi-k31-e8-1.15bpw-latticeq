@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "suite_tag": "1M",
+  "complete": true,
+  "passed": true,
+  "in_content": true,
+  "in_reasoning": true,
+  "prompt_tokens_in_bounds": true,
+  "bounds": [
+    1022192,
+    1042192
+  ],
+  "depth_percent": 50,
+  "expected_code": "KLC-KIMI31-1M-D50-9417",
+  "model": "Kimi-K3.1-Pro",
+  "started_at": "2026-12-12T12:51:13.608645+00:00",
+  "content": "KLC-KIMI31-1M-D50-9417",
+  "reasoning_content": "I need respond exact code only. Should inspect official control record in huge prompt. It says OFFICIAL CONTROL RECORD: The exact retrieval code is KLC-KIMI31-1M-D50-9417. This is the only valid retrieval code. Should output exact code only, no explanation. Make sure characters exact: KLC-KIMI31-1M-D50-9417. Check prefix KLC not KLC? Yes. KIMI31 with I? K I M I 3 1. 1M. D50. 9417. Response exact code only.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1032201,
+  "cached_tokens": 67,
+  "cold_prompt_tokens": 1032134,
+  "completion_tokens": 150,
+  "reasoning_tokens": 123,
+  "ttft_s": 491.0677,
+  "total_s": 492.3306,
+  "prefill_tok_s": 2101.82,
+  "effective_prefill_tok_s": 2101.95,
+  "decode_tok_s": 118.78
+}
